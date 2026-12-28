@@ -1,0 +1,35 @@
+[h1]STRESSLESS POD AND SHUTTLE[/h1]
+A quality-of-life mod that removes tedious clicking from drop pod and shuttle loading, launching, returning, and disembarking.
+Built on top of vanilla hauling logic for strong compatibility with hauling/storage mods.
+
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
+
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/en/overview.png[/img]
+
+[h2]Key Features[/h2]
+[list]
+[*] [b]Auto-launch scheduling[/b]: Pick cargo, pawns, and destination in one step—pods and shuttles launch automatically when loading completes.
+[*] [b]Smart pod mass balancing[/b]: Balances cargo across pods automatically, avoids overweight errors, and leaves empty pods behind.
+[*] [b]Right-click quick board &amp; schedule[/b]: Select multiple colonists and right-click a pod or shuttle to distribute them and schedule immediately.
+[*] [b]Range multi-select (customizable key)[/b]: Hold your chosen key (default: Shift, changeable to Ctrl or Alt) and click in the loading dialog to select or clear a range of items at once.
+[*] [b]Landing beacon pads &amp; Return to base[/b]: Place 4 beacons at corners to define shuttle landing pads (or fall back to open space). Supports returning from Odyssey orbital bases.
+[*] [b]Instant disembark &amp; auto-unload[/b]: All humanlike passengers disembark together on landing; pads can auto-unload cargo items.
+[*] [b]Clear map overlays[/b]: Circular progress ring, countdown clock, and occupant icons (toggleable with opacity control).
+[*] [b]Keep current view options[/b]: Prevent forced camera jumps on auto-launch and arrival.
+[/list]
+
+[h2]Requirements &amp; Compatibility[/h2]
+[list]
+[*] RimWorld 1.6 / 1.7
+[*] Requires: Harmony
+[*] Odyssey DLC supported (shuttles &amp; orbital layer); drop pod features work without Odyssey.
+[*] Safe to add or remove mid-save.
+[*] Languages: English, Japanese, Simplified Chinese, Traditional Chinese, Korean, Russian.
+[/list]
+
+[h2]Settings[/h2]
+Configure everything in [b]Options → Mod Settings → Stressless Pod and Shuttle[/b] across 5 categories:
+Display &amp; UI / Camera Transitions / Loading &amp; Controls (multi-select key &amp; timeout) / Shuttle (instant disembark &amp; parking direction) / Other.
+
+[h2]Source &amp; Issue Reports[/h2]
+[url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub Repository[/url]

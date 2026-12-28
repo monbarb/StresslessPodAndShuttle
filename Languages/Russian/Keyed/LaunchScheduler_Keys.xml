@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LaunchScheduler_ScheduleLaunch>Автозапуск</LaunchScheduler_ScheduleLaunch>
+  <LaunchScheduler_ScheduleGroup>Групповой автозапуск</LaunchScheduler_ScheduleGroup>
+  <LaunchScheduler_ScheduleLaunchDesc>Выберите груз и пешек, затем сразу укажите цель. Запуск произойдёт автоматически после завершения погрузки.</LaunchScheduler_ScheduleLaunchDesc>
+  <LaunchScheduler_ScheduleGroupDesc>Выберите груз и пешек для выбранных капсул и укажите цель. Группа стартует одновременно после погрузки.</LaunchScheduler_ScheduleGroupDesc>
+  <LaunchScheduler_CancelSchedule>Отменить автозапуск</LaunchScheduler_CancelSchedule>
+  <LaunchScheduler_CancelScheduleDesc>Отменяет только расписание автозапуска, продолжая погрузку.</LaunchScheduler_CancelScheduleDesc>
+  <LaunchScheduler_InspectScheduled>Автозапуск запланирован: {0}</LaunchScheduler_InspectScheduled>
+  <LaunchScheduler_PreCheckFailed>Не удалось запланировать запуск: {0}</LaunchScheduler_PreCheckFailed>
+  <LaunchScheduler_AutoLaunchAborted>Автозапуск прерван: {0}</LaunchScheduler_AutoLaunchAborted>
+  <LaunchScheduler_ReasonOutOfRange>Цель вне дальности (расстояние {0} кл., макс. {1}).</LaunchScheduler_ReasonOutOfRange>
+  <LaunchScheduler_ReasonInsufficientFuel>Недостаточно топлива (нужно {0}, есть {1}).</LaunchScheduler_ReasonInsufficientFuel>
+  <LaunchScheduler_ReasonInvalidDestination>Цель или действие при прибытии больше недоступны.</LaunchScheduler_ReasonInvalidDestination>
+  <LaunchScheduler_ReasonNotSpawned>Транспорт или карта больше недоступны.</LaunchScheduler_ReasonNotSpawned>
+  <LaunchScheduler_PodOverCapacity>При распределении по капсулам {0} кг не помещаются в одну капсулу ({1} кг). Уменьшите груз или число пешек.</LaunchScheduler_PodOverCapacity>
+  <LaunchScheduler_SettingsDebugMessages>Показывать отладочные сообщения</LaunchScheduler_SettingsDebugMessages>
+  <LaunchScheduler_SettingsDebugMessagesDesc>Показывать диагностические уведомления в левом верхнем углу (обычно выключено).</LaunchScheduler_SettingsDebugMessagesDesc>
+  <LaunchScheduler_EmptyPodsLeftBehind>Пустых капсул оставлено: {0}; запущены только загруженные.</LaunchScheduler_EmptyPodsLeftBehind>
+  <LaunchScheduler_Rebalanced>Вес перед запуском перераспределён: {0} кг перенесено в другие капсулы.</LaunchScheduler_Rebalanced>
+  <LaunchScheduler_SettingsTimeoutLabel>Проверка тайм-аута погрузки: {0}</LaunchScheduler_SettingsTimeoutLabel>
+  <LaunchScheduler_SettingsTimeoutOff>Выкл</LaunchScheduler_SettingsTimeoutOff>
+  <LaunchScheduler_SettingsTimeoutHours>{0} ч</LaunchScheduler_SettingsTimeoutHours>
+  <LaunchScheduler_SettingsTimeoutDesc>Спросить, запускать ли как есть, если погрузка не завершилась за указанное время.</LaunchScheduler_SettingsTimeoutDesc>
+  <LaunchScheduler_TimeoutNothingLoaded>Пока ничего не загружено — запуск невозможен, бронь отменена.</LaunchScheduler_TimeoutNothingLoaded>
+  <LaunchScheduler_SettingsKeepView>При автозапуске: не менять камеру</LaunchScheduler_SettingsKeepView>
+  <LaunchScheduler_SettingsKeepViewDesc>Не переключаться на карту запуска, если вы смотрите другую карту или карту мира.</LaunchScheduler_SettingsKeepViewDesc>
+  <LaunchScheduler_SettingsKeepHomeArrival>При посадке на базе: не менять камеру</LaunchScheduler_SettingsKeepHomeArrival>
+  <LaunchScheduler_SettingsKeepHomeArrivalDesc>Не перепрыгивать камерой на вашу базу при посадке капсул или шаттлов.</LaunchScheduler_SettingsKeepHomeArrivalDesc>
+  <LaunchScheduler_SettingsSkipAwayJump>При высадке вне базы: не менять камеру</LaunchScheduler_SettingsSkipAwayJump>
+  <LaunchScheduler_SettingsSkipAwayJumpDesc>Не перепрыгивать камерой на вражеские базы и руины при прибытии (рек. выкл).</LaunchScheduler_SettingsSkipAwayJumpDesc>
+  <LaunchScheduler_SettingsSkipLeaving>При вылете вне базы: не менять камеру</LaunchScheduler_SettingsSkipLeaving>
+  <LaunchScheduler_SettingsSkipLeavingDesc>Не переключать камеру на карту вылета (анимация взлёта всё равно проигрывается).</LaunchScheduler_SettingsSkipLeavingDesc>
+  <LaunchScheduler_SettingsShiftMultiSelect>Массовый выбор через {0}+клик</LaunchScheduler_SettingsShiftMultiSelect>
+  <LaunchScheduler_SettingsShiftMultiSelectDesc>Зажмите {0} и кликните в окне погрузки, чтобы выделить или снять диапазон предметов сразу.</LaunchScheduler_SettingsShiftMultiSelectDesc>
+  <LaunchScheduler_SettingsMultiSelectKey>Клавиша мультивыбора</LaunchScheduler_SettingsMultiSelectKey>
+  <LaunchScheduler_SettingsResetDefault>Сбросить настройки</LaunchScheduler_SettingsResetDefault>
+  <LaunchScheduler_QuickBoard>Посадить в {0}</LaunchScheduler_QuickBoard>
+  <LaunchScheduler_QuickBoardMulti>Посадить выбранных ({1}) в {0}</LaunchScheduler_QuickBoardMulti>
+  <LaunchScheduler_QuickBoardSchedule>Посадить в {0} и запланировать запуск</LaunchScheduler_QuickBoardSchedule>
+  <LaunchScheduler_QuickBoardScheduleMulti>Посадить выбранных ({1}) в {0} и запланировать запуск</LaunchScheduler_QuickBoardScheduleMulti>
+  <LaunchScheduler_QuickBoardOverweight>перегруз</LaunchScheduler_QuickBoardOverweight>
+  <LaunchScheduler_ConfirmContentsWillBeLost>Запуск сюда уничтожит весь груз и пассажиров. Всё равно запланировать?</LaunchScheduler_ConfirmContentsWillBeLost>
+  <LaunchScheduler_LaunchNow>Запустить как есть</LaunchScheduler_LaunchNow>
+  <LaunchScheduler_LaunchNowDesc>Не ждать оставшийся груз и стартовать немедленно с тем, что уже внутри.</LaunchScheduler_LaunchNowDesc>
+  <LaunchScheduler_SettingsOverlayOpacity>Непрозрачность индикаторов: {0}%</LaunchScheduler_SettingsOverlayOpacity>
+  <LaunchScheduler_SettingsOverlayOpacityDesc>Настраивает прозрачность часов, кругового прогресса и иконок пассажиров.</LaunchScheduler_SettingsOverlayOpacityDesc>
+  <LaunchScheduler_SettingsShuttleInstantUnload>Мгновенная высадка из шаттла</LaunchScheduler_SettingsShuttleInstantUnload>
+  <LaunchScheduler_SettingsShuttleInstantUnloadDesc>После посадки шаттла все пассажиры-люди выходят одновременно (груз и животные остаются).</LaunchScheduler_SettingsShuttleInstantUnloadDesc>
+  <LaunchScheduler_BeaconPadReady>Площадка активна ({0}×{1}, мест для шаттлов: {2})</LaunchScheduler_BeaconPadReady>
+  <LaunchScheduler_BeaconWaitingCorners>Ожидание: поставьте 4 маяка по углам (мин. 5×5)</LaunchScheduler_BeaconWaitingCorners>
+  <LaunchScheduler_ReturnToBase>Вернуться на базу</LaunchScheduler_ReturnToBase>
+  <LaunchScheduler_ReturnToBaseDesc>Открывает окно погрузки и бронирует возврат на свободную площадку маяков (или открытое место).</LaunchScheduler_ReturnToBaseDesc>
+  <LaunchScheduler_ReturnBaseOption>{0} (площадок: {1})</LaunchScheduler_ReturnBaseOption>
+  <LaunchScheduler_ReturnBaseOptionNoBeacon>{0} (без маяков — открытое место)</LaunchScheduler_ReturnBaseOptionNoBeacon>
+  <LaunchScheduler_ReturnNoBaseInRange>Не найдена база игрока для возврата.</LaunchScheduler_ReturnNoBaseInRange>
+  <LaunchScheduler_ReturnOutOfRange>Недостаточно топлива или дальности до базы игрока.</LaunchScheduler_ReturnOutOfRange>
+  <LaunchScheduler_ReturnBaseMissing>Карта базы возврата не найдена.</LaunchScheduler_ReturnBaseMissing>
+  <LaunchScheduler_ReturnNoSpace>Площадка занята, и рядом нет места для посадки.</LaunchScheduler_ReturnNoSpace>
+  <LaunchScheduler_ReturnNoOpenSpace>На базе нет свободного места для посадки. Установите маяки посадки.</LaunchScheduler_ReturnNoOpenSpace>
+  <LaunchScheduler_ReturnDestMarker>{0} (площадка)</LaunchScheduler_ReturnDestMarker>
+  <LaunchScheduler_ReturnDestFallback>{0} (рядом с площадкой)</LaunchScheduler_ReturnDestFallback>
+  <LaunchScheduler_ReturnDestOpenSpot>{0} (открытое место)</LaunchScheduler_ReturnDestOpenSpot>
+  <LaunchScheduler_ReturnScheduled>Возврат запланирован: {0}.</LaunchScheduler_ReturnScheduled>
+  <LaunchScheduler_ReturnScheduledNoBeacon>Маяки не найдены; возврат запланирован на открытое место: {0} (поставьте 4 маяка по углам).</LaunchScheduler_ReturnScheduledNoBeacon>
+  <LaunchScheduler_MarkerAutoUnload>Автовыгрузка груза</LaunchScheduler_MarkerAutoUnload>
+  <LaunchScheduler_MarkerAutoUnloadDesc>Автоматически выгружать весь груз при посадке шаттла на эту площадку.</LaunchScheduler_MarkerAutoUnloadDesc>
+  <LaunchScheduler_MarkerAutoUnloadOn>Автовыгрузка: ВКЛ</LaunchScheduler_MarkerAutoUnloadOn>
+  <LaunchScheduler_CatDisplay>Отображение и UI</LaunchScheduler_CatDisplay>
+  <LaunchScheduler_CatCamera>Переходы камеры</LaunchScheduler_CatCamera>
+  <LaunchScheduler_CatLoading>Погрузка и управление</LaunchScheduler_CatLoading>
+  <LaunchScheduler_CatShuttle>Шаттл</LaunchScheduler_CatShuttle>
+  <LaunchScheduler_CatOther>Прочее</LaunchScheduler_CatOther>
+  <LaunchScheduler_SettingsParkingPriority>Приоритет ориентации</LaunchScheduler_SettingsParkingPriority>
+  <LaunchScheduler_SettingsParkingHorizontal>Сначала горизонтально</LaunchScheduler_SettingsParkingHorizontal>
+  <LaunchScheduler_SettingsParkingVertical>Сначала вертикально</LaunchScheduler_SettingsParkingVertical>
+  <LaunchScheduler_SettingsHorizDir>Горизонтально</LaunchScheduler_SettingsHorizDir>
+  <LaunchScheduler_SettingsVertDir>Вертикально</LaunchScheduler_SettingsVertDir>
+  <LaunchScheduler_SettingsRotEast>Вправо / восток (люк: юг)</LaunchScheduler_SettingsRotEast>
+  <LaunchScheduler_SettingsRotWest>Влево / запад (люк: север)</LaunchScheduler_SettingsRotWest>
+  <LaunchScheduler_SettingsRotNorth>Вверх / север (люк: восток)</LaunchScheduler_SettingsRotNorth>
+  <LaunchScheduler_SettingsRotSouth>Вниз / юг (люк: запад)</LaunchScheduler_SettingsRotSouth>
+  <LaunchScheduler_SettingsParkingPreview>Предпросмотр: сначала {0}, иначе {1}.</LaunchScheduler_SettingsParkingPreview>
+  <LaunchScheduler_BeaconPadRoofed>Под крышей: {0} кл. (нельзя садиться под крышей)</LaunchScheduler_BeaconPadRoofed>
+  <LaunchScheduler_SettingsShowOccupantBadge>Показывать иконки пассажиров</LaunchScheduler_SettingsShowOccupantBadge>
+  <LaunchScheduler_SettingsShowOccupantBadgeDesc>Отображает иконки пассажиров в правом верхнем углу капсулы или шаттла.</LaunchScheduler_SettingsShowOccupantBadgeDesc>
+  <LaunchScheduler_SettingsShowRoundBar>Показывать кольцо прогресса и таймер</LaunchScheduler_SettingsShowRoundBar>
+  <LaunchScheduler_SettingsShowRoundBarDesc>Отображает круговой индикатор погрузки и часы обратного отсчёта в правом нижнем углу.</LaunchScheduler_SettingsShowRoundBarDesc>
+</LanguageData>

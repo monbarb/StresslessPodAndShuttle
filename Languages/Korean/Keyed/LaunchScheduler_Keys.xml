@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LaunchScheduler_ScheduleLaunch>자동 발사 예약</LaunchScheduler_ScheduleLaunch>
+  <LaunchScheduler_ScheduleGroup>그룹 자동 발사</LaunchScheduler_ScheduleGroup>
+  <LaunchScheduler_ScheduleLaunchDesc>화물과 정착민을 고른 직후 목적지를 지정합니다. 적재가 완료되면 자동으로 발사됩니다.</LaunchScheduler_ScheduleLaunchDesc>
+  <LaunchScheduler_ScheduleGroupDesc>선택한 수송 포드 그룹에 화물과 정착민을 지정하고 목적지를 설정하면 적재 완료 즉시 일제 발사됩니다.</LaunchScheduler_ScheduleGroupDesc>
+  <LaunchScheduler_CancelSchedule>자동 발사 취소</LaunchScheduler_CancelSchedule>
+  <LaunchScheduler_CancelScheduleDesc>적재는 유지한 채 자동 발사 예약만 취소합니다.</LaunchScheduler_CancelScheduleDesc>
+  <LaunchScheduler_InspectScheduled>자동 발사 예약됨: {0}</LaunchScheduler_InspectScheduled>
+  <LaunchScheduler_PreCheckFailed>발사 예약을 생성할 수 없습니다: {0}</LaunchScheduler_PreCheckFailed>
+  <LaunchScheduler_AutoLaunchAborted>자동 발사가 중단되었습니다: {0}</LaunchScheduler_AutoLaunchAborted>
+  <LaunchScheduler_ReasonOutOfRange>목적지가 사거리 밖입니다(거리 {0}타일, 최대 {1}타일).</LaunchScheduler_ReasonOutOfRange>
+  <LaunchScheduler_ReasonInsufficientFuel>연료가 부족합니다(필요 {0}, 현재 {1}).</LaunchScheduler_ReasonInsufficientFuel>
+  <LaunchScheduler_ReasonInvalidDestination>목적지 또는 착륙 방식이 더 이상 유효하지 않습니다.</LaunchScheduler_ReasonInvalidDestination>
+  <LaunchScheduler_ReasonNotSpawned>수송체 또는 맵이 더 이상 유효하지 않습니다.</LaunchScheduler_ReasonNotSpawned>
+  <LaunchScheduler_PodOverCapacity>포드별로 나누어 실어도 단일 포드 용량({1} kg)을 초과하는 화물이 {0} kg 있습니다. 화물이나 인원을 줄여 주세요.</LaunchScheduler_PodOverCapacity>
+  <LaunchScheduler_SettingsDebugMessages>디버그 메시지 표시</LaunchScheduler_SettingsDebugMessages>
+  <LaunchScheduler_SettingsDebugMessagesDesc>빈 포드 잔류 안내 등 진단 메시지를 좌측 상단에 표시합니다(일반적으로 끄기 권장).</LaunchScheduler_SettingsDebugMessagesDesc>
+  <LaunchScheduler_EmptyPodsLeftBehind>빈 포드 {0}대는 남겨두고 화물이 있는 포드만 발사했습니다.</LaunchScheduler_EmptyPodsLeftBehind>
+  <LaunchScheduler_Rebalanced>발사 전 무게를 자동 조정했습니다: {0} kg을 다른 포드로 이동.</LaunchScheduler_Rebalanced>
+  <LaunchScheduler_SettingsTimeoutLabel>적재 시간 초과 확인: {0}</LaunchScheduler_SettingsTimeoutLabel>
+  <LaunchScheduler_SettingsTimeoutOff>표시 안 함</LaunchScheduler_SettingsTimeoutOff>
+  <LaunchScheduler_SettingsTimeoutHours>{0}시간</LaunchScheduler_SettingsTimeoutHours>
+  <LaunchScheduler_SettingsTimeoutDesc>예약 후 지정 시간이 지나도 적재가 끝나지 않으면 현재 상태로 발사할지 묻습니다.</LaunchScheduler_SettingsTimeoutDesc>
+  <LaunchScheduler_TimeoutNothingLoaded>아직 적재된 것이 없어 발사할 수 없습니다. 예약을 취소했습니다.</LaunchScheduler_TimeoutNothingLoaded>
+  <LaunchScheduler_SettingsKeepView>자동 발사 시: 현재 화면 유지</LaunchScheduler_SettingsKeepView>
+  <LaunchScheduler_SettingsKeepViewDesc>다른 맵이나 월드맵을 보는 중에도 자동 발사 시 발사 맵으로 화면이 전환되지 않습니다.</LaunchScheduler_SettingsKeepViewDesc>
+  <LaunchScheduler_SettingsKeepHomeArrival>기지 착륙 시: 현재 화면 유지</LaunchScheduler_SettingsKeepHomeArrival>
+  <LaunchScheduler_SettingsKeepHomeArrivalDesc>포드나 셔틀이 기지에 착륙할 때 카메라가 자동으로 이동하지 않습니다.</LaunchScheduler_SettingsKeepHomeArrivalDesc>
+  <LaunchScheduler_SettingsSkipAwayJump>원정지 착륙 시: 현재 화면 유지</LaunchScheduler_SettingsSkipAwayJump>
+  <LaunchScheduler_SettingsSkipAwayJumpDesc>적 거점이나 유적에 착륙할 때 자동으로 이동하지 않습니다(끄기 권장).</LaunchScheduler_SettingsSkipAwayJumpDesc>
+  <LaunchScheduler_SettingsSkipLeaving>원정지 출발 시: 현재 화면 유지</LaunchScheduler_SettingsSkipLeaving>
+  <LaunchScheduler_SettingsSkipLeavingDesc>기지 외 맵에서 출발할 때 발사 맵으로 강제 전환하지 않습니다(이륙 연출은 유지).</LaunchScheduler_SettingsSkipLeavingDesc>
+  <LaunchScheduler_SettingsShiftMultiSelect>{0}+클릭으로 범위 일괄 선택</LaunchScheduler_SettingsShiftMultiSelect>
+  <LaunchScheduler_SettingsShiftMultiSelectDesc>적재 창에서 {0} 키를 누른 채 클릭하면 범위 내 항목을 한 번에 선택/해제합니다.</LaunchScheduler_SettingsShiftMultiSelectDesc>
+  <LaunchScheduler_SettingsMultiSelectKey>다중 선택 보조 키</LaunchScheduler_SettingsMultiSelectKey>
+  <LaunchScheduler_SettingsResetDefault>기본 설정으로 복원</LaunchScheduler_SettingsResetDefault>
+  <LaunchScheduler_QuickBoard>{0}에 탑승</LaunchScheduler_QuickBoard>
+  <LaunchScheduler_QuickBoardMulti>선택한 {1}명을 {0}에 탑승</LaunchScheduler_QuickBoardMulti>
+  <LaunchScheduler_QuickBoardSchedule>{0}에 탑승 후 발사 예약</LaunchScheduler_QuickBoardSchedule>
+  <LaunchScheduler_QuickBoardScheduleMulti>선택한 {1}명을 {0}에 탑승 후 발사 예약</LaunchScheduler_QuickBoardScheduleMulti>
+  <LaunchScheduler_QuickBoardOverweight>중량 초과</LaunchScheduler_QuickBoardOverweight>
+  <LaunchScheduler_ConfirmContentsWillBeLost>이 목적지로 발사하면 모든 적재물이 소실됩니다. 계속 예약할까요?</LaunchScheduler_ConfirmContentsWillBeLost>
+  <LaunchScheduler_LaunchNow>현재 상태로 발사</LaunchScheduler_LaunchNow>
+  <LaunchScheduler_LaunchNowDesc>남은 화물을 기다리지 않고 현재 적재된 상태로 즉시 예약된 목적지로 발사합니다.</LaunchScheduler_LaunchNowDesc>
+  <LaunchScheduler_SettingsOverlayOpacity>오버레이 불투명도: {0}%</LaunchScheduler_SettingsOverlayOpacity>
+  <LaunchScheduler_SettingsOverlayOpacityDesc>시계, 원형 진행 링, 탑승 아이콘의 불투명도를 조절합니다.</LaunchScheduler_SettingsOverlayOpacityDesc>
+  <LaunchScheduler_SettingsShuttleInstantUnload>셔틀 착륙 시 승객 일괄 하차</LaunchScheduler_SettingsShuttleInstantUnload>
+  <LaunchScheduler_SettingsShuttleInstantUnloadDesc>플레이어 셔틀이 착륙하면 탑승 중인 인간형 폰을 한 번에 내립니다(화물/동물은 유지).</LaunchScheduler_SettingsShuttleInstantUnloadDesc>
+  <LaunchScheduler_BeaconPadReady>착륙 패드 활성({0}×{1}, 셔틀 {2}대 가능)</LaunchScheduler_BeaconPadReady>
+  <LaunchScheduler_BeaconWaitingCorners>대기 중: 네 모서리에 비콘 4개 설치 시 활성(최소 5×5)</LaunchScheduler_BeaconWaitingCorners>
+  <LaunchScheduler_ReturnToBase>기지로 귀환</LaunchScheduler_ReturnToBase>
+  <LaunchScheduler_ReturnToBaseDesc>적재 창을 열고 확인하면 사거리 내 기지의 빈 착륙 비콘 패드(없으면 빈 공간)로 귀환을 예약합니다.</LaunchScheduler_ReturnToBaseDesc>
+  <LaunchScheduler_ReturnBaseOption>{0}(패드 {1}개)</LaunchScheduler_ReturnBaseOption>
+  <LaunchScheduler_ReturnBaseOptionNoBeacon>{0}(비콘 없음・빈 공간 착륙)</LaunchScheduler_ReturnBaseOptionNoBeacon>
+  <LaunchScheduler_ReturnNoBaseInRange>귀환할 플레이어 기지 맵을 찾을 수 없습니다.</LaunchScheduler_ReturnNoBaseInRange>
+  <LaunchScheduler_ReturnOutOfRange>연료 또는 사거리가 부족하여 기지에 도달할 수 없습니다.</LaunchScheduler_ReturnOutOfRange>
+  <LaunchScheduler_ReturnBaseMissing>귀환 대상 기지 맵을 찾을 수 없습니다.</LaunchScheduler_ReturnBaseMissing>
+  <LaunchScheduler_ReturnNoSpace>착륙 패드가 막혀 있으며 주변에도 착륙 공간이 없습니다.</LaunchScheduler_ReturnNoSpace>
+  <LaunchScheduler_ReturnNoOpenSpace>대상 기지에 착륙할 빈 공간이 없습니다. 셔틀 착륙 비콘을 설치하세요.</LaunchScheduler_ReturnNoOpenSpace>
+  <LaunchScheduler_ReturnDestMarker>{0}(착륙 패드)</LaunchScheduler_ReturnDestMarker>
+  <LaunchScheduler_ReturnDestFallback>{0}(착륙 패드 근처)</LaunchScheduler_ReturnDestFallback>
+  <LaunchScheduler_ReturnDestOpenSpot>{0}(빈 공간)</LaunchScheduler_ReturnDestOpenSpot>
+  <LaunchScheduler_ReturnScheduled>{0}(으)로 귀환을 예약했습니다.</LaunchScheduler_ReturnScheduled>
+  <LaunchScheduler_ReturnScheduledNoBeacon>착륙 비콘이 없어 {0}의 빈 공간으로 귀환을 예약했습니다(위치를 지정하려면 네 모서리에 비콘을 설치하세요).</LaunchScheduler_ReturnScheduledNoBeacon>
+  <LaunchScheduler_MarkerAutoUnload>화물 자동 하역</LaunchScheduler_MarkerAutoUnload>
+  <LaunchScheduler_MarkerAutoUnloadDesc>셔틀이 이 착륙 패드에 착륙하면 모든 화물을 자동으로 내립니다.</LaunchScheduler_MarkerAutoUnloadDesc>
+  <LaunchScheduler_MarkerAutoUnloadOn>자동 하역: 켜짐</LaunchScheduler_MarkerAutoUnloadOn>
+  <LaunchScheduler_CatDisplay>표시 및 UI</LaunchScheduler_CatDisplay>
+  <LaunchScheduler_CatCamera>화면 전환</LaunchScheduler_CatCamera>
+  <LaunchScheduler_CatLoading>적재 및 조작</LaunchScheduler_CatLoading>
+  <LaunchScheduler_CatShuttle>셔틀</LaunchScheduler_CatShuttle>
+  <LaunchScheduler_CatOther>기타</LaunchScheduler_CatOther>
+  <LaunchScheduler_SettingsParkingPriority>자동 착륙 방향 우선순위</LaunchScheduler_SettingsParkingPriority>
+  <LaunchScheduler_SettingsParkingHorizontal>가로 배치 우선</LaunchScheduler_SettingsParkingHorizontal>
+  <LaunchScheduler_SettingsParkingVertical>세로 배치 우선</LaunchScheduler_SettingsParkingVertical>
+  <LaunchScheduler_SettingsHorizDir>가로 방향</LaunchScheduler_SettingsHorizDir>
+  <LaunchScheduler_SettingsVertDir>세로 방향</LaunchScheduler_SettingsVertDir>
+  <LaunchScheduler_SettingsRotEast>오른쪽/동쪽(출입문: 아래)</LaunchScheduler_SettingsRotEast>
+  <LaunchScheduler_SettingsRotWest>왼쪽/서쪽(출입문: 위)</LaunchScheduler_SettingsRotWest>
+  <LaunchScheduler_SettingsRotNorth>위쪽/북쪽(출입문: 오른쪽)</LaunchScheduler_SettingsRotNorth>
+  <LaunchScheduler_SettingsRotSouth>아래쪽/남쪽(출입문: 왼쪽)</LaunchScheduler_SettingsRotSouth>
+  <LaunchScheduler_SettingsParkingPreview>미리보기: {0} 우선, 공간이 없으면 {1} 시도.</LaunchScheduler_SettingsParkingPreview>
+  <LaunchScheduler_BeaconPadRoofed>지붕 있음: {0}칸(지붕 아래에는 착륙 불가)</LaunchScheduler_BeaconPadRoofed>
+  <LaunchScheduler_SettingsShowOccupantBadge>탑승 아이콘 표시</LaunchScheduler_SettingsShowOccupantBadge>
+  <LaunchScheduler_SettingsShowOccupantBadgeDesc>포드나 셔틀에 탑승 중이거나 탑승 대기 중인 폰이 있으면 우측 상단에 아이콘을 표시합니다.</LaunchScheduler_SettingsShowOccupantBadgeDesc>
+  <LaunchScheduler_SettingsShowRoundBar>진행 링 및 카운트다운 표시</LaunchScheduler_SettingsShowRoundBar>
+  <LaunchScheduler_SettingsShowRoundBarDesc>포드나 셔틀 우측 하단에 적재 진행 링과 발사 카운트다운 시계를 표시합니다.</LaunchScheduler_SettingsShowRoundBarDesc>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <LaunchScheduler_LandingMarker.label>穿梭機降落信標</LaunchScheduler_LandingMarker.label>
+  <LaunchScheduler_LandingMarker.description>用於標記穿梭機降落區域四個角的信標（安裝方式與原版飛船降落信標相同，燈光為淺藍色）。在空地四角放置 4 個即可形成降落坪（最小尺寸 5×5）。系統會按建成順序優先使用，並可在選中信標時切換自動卸貨。</LaunchScheduler_LandingMarker.description>
+</LanguageData>

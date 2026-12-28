@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LaunchScheduler_ScheduleLaunch>預約自動發射</LaunchScheduler_ScheduleLaunch>
+  <LaunchScheduler_ScheduleGroup>編組自動發射</LaunchScheduler_ScheduleGroup>
+  <LaunchScheduler_ScheduleLaunchDesc>選擇貨物與殖民者後立即指定目的地，裝載完成即自動發射。</LaunchScheduler_ScheduleLaunchDesc>
+  <LaunchScheduler_ScheduleGroupDesc>為選中的運輸艙編組選擇貨物與殖民者並立即指定目的地，裝載完成後自動齊射。</LaunchScheduler_ScheduleGroupDesc>
+  <LaunchScheduler_CancelSchedule>取消自動發射</LaunchScheduler_CancelSchedule>
+  <LaunchScheduler_CancelScheduleDesc>僅取消自動發射預約，保留當前的裝載任務。</LaunchScheduler_CancelScheduleDesc>
+  <LaunchScheduler_InspectScheduled>已預約自動發射：{0}</LaunchScheduler_InspectScheduled>
+  <LaunchScheduler_PreCheckFailed>無法建立發射預約：{0}</LaunchScheduler_PreCheckFailed>
+  <LaunchScheduler_AutoLaunchAborted>已中止自動發射：{0}</LaunchScheduler_AutoLaunchAborted>
+  <LaunchScheduler_ReasonOutOfRange>目的地超出射程（距離 {0} 格，最大 {1} 格）。</LaunchScheduler_ReasonOutOfRange>
+  <LaunchScheduler_ReasonInsufficientFuel>燃料不足（需要 {0}，目前 {1}）。</LaunchScheduler_ReasonInsufficientFuel>
+  <LaunchScheduler_ReasonInvalidDestination>目的地或著陸方式已失效。</LaunchScheduler_ReasonInvalidDestination>
+  <LaunchScheduler_ReasonNotSpawned>運輸載具或地圖已失效。</LaunchScheduler_ReasonNotSpawned>
+  <LaunchScheduler_PodOverCapacity>分散裝載到各運輸艙時，仍有 {0} kg 超出單艙容量（{1} kg）。請減少貨物或人數。</LaunchScheduler_PodOverCapacity>
+  <LaunchScheduler_SettingsDebugMessages>顯示除錯訊息</LaunchScheduler_SettingsDebugMessages>
+  <LaunchScheduler_SettingsDebugMessagesDesc>在左上角顯示空艙留守等診斷提示（通常建議關閉）。</LaunchScheduler_SettingsDebugMessagesDesc>
+  <LaunchScheduler_EmptyPodsLeftBehind>已將 {0} 個空運輸艙留在發射台，僅發射有貨物的運輸艙。</LaunchScheduler_EmptyPodsLeftBehind>
+  <LaunchScheduler_Rebalanced>發射前已自動平衡重量：將 {0} kg 轉移至其他運輸艙。</LaunchScheduler_Rebalanced>
+  <LaunchScheduler_SettingsTimeoutLabel>裝載逾時確認：{0}</LaunchScheduler_SettingsTimeoutLabel>
+  <LaunchScheduler_SettingsTimeoutOff>不提示</LaunchScheduler_SettingsTimeoutOff>
+  <LaunchScheduler_SettingsTimeoutHours>{0} 小時</LaunchScheduler_SettingsTimeoutHours>
+  <LaunchScheduler_SettingsTimeoutDesc>預約後超過指定時間仍未裝完時，詢問是否直接發射。</LaunchScheduler_SettingsTimeoutDesc>
+  <LaunchScheduler_TimeoutNothingLoaded>尚未裝載任何物品或人員，無法發射，已取消預約。</LaunchScheduler_TimeoutNothingLoaded>
+  <LaunchScheduler_SettingsKeepView>自動發射時：保持目前視角</LaunchScheduler_SettingsKeepView>
+  <LaunchScheduler_SettingsKeepViewDesc>正在查看其他地圖或世界地圖時，自動發射不會強制跳轉回發射地圖。</LaunchScheduler_SettingsKeepViewDesc>
+  <LaunchScheduler_SettingsKeepHomeArrival>抵達基地時：保持目前視角</LaunchScheduler_SettingsKeepHomeArrival>
+  <LaunchScheduler_SettingsKeepHomeArrivalDesc>運輸艙或穿梭機降落在玩家基地時，不自動跳轉鏡頭。</LaunchScheduler_SettingsKeepHomeArrivalDesc>
+  <LaunchScheduler_SettingsSkipAwayJump>抵達遠征地時：保持目前視角</LaunchScheduler_SettingsSkipAwayJump>
+  <LaunchScheduler_SettingsSkipAwayJumpDesc>降落在敵方據點或遺跡時不自動跳轉鏡頭（建議關閉）。</LaunchScheduler_SettingsSkipAwayJumpDesc>
+  <LaunchScheduler_SettingsSkipLeaving>從遠征地起飛時：保持目前視角</LaunchScheduler_SettingsSkipLeaving>
+  <LaunchScheduler_SettingsSkipLeavingDesc>從非基地地圖起飛時不強制跳轉鏡頭（起飛動畫仍會播放）。</LaunchScheduler_SettingsSkipLeavingDesc>
+  <LaunchScheduler_SettingsShiftMultiSelect>{0}＋點擊批次範圍選擇</LaunchScheduler_SettingsShiftMultiSelect>
+  <LaunchScheduler_SettingsShiftMultiSelectDesc>在裝載介面按住 {0} 並點擊，可一次性選擇或取消該範圍內的物品。</LaunchScheduler_SettingsShiftMultiSelectDesc>
+  <LaunchScheduler_SettingsMultiSelectKey>多選修飾鍵</LaunchScheduler_SettingsMultiSelectKey>
+  <LaunchScheduler_SettingsResetDefault>恢復預設設定</LaunchScheduler_SettingsResetDefault>
+  <LaunchScheduler_QuickBoard>登上 {0}</LaunchScheduler_QuickBoard>
+  <LaunchScheduler_QuickBoardMulti>讓選中的 {1} 人登上 {0}</LaunchScheduler_QuickBoardMulti>
+  <LaunchScheduler_QuickBoardSchedule>登上 {0} 並預約發射</LaunchScheduler_QuickBoardSchedule>
+  <LaunchScheduler_QuickBoardScheduleMulti>讓選中的 {1} 人登上 {0} 並預約發射</LaunchScheduler_QuickBoardScheduleMulti>
+  <LaunchScheduler_QuickBoardOverweight>超重</LaunchScheduler_QuickBoardOverweight>
+  <LaunchScheduler_ConfirmContentsWillBeLost>發射至此目的地將遺失全部貨物與人員，仍要預約嗎？</LaunchScheduler_ConfirmContentsWillBeLost>
+  <LaunchScheduler_LaunchNow>立即依目前狀態發射</LaunchScheduler_LaunchNow>
+  <LaunchScheduler_LaunchNowDesc>不再等待剩餘貨物，直接以目前裝載的內容發射至預約目的地。</LaunchScheduler_LaunchNowDesc>
+  <LaunchScheduler_SettingsOverlayOpacity>懸浮指示不透明度：{0}%</LaunchScheduler_SettingsOverlayOpacity>
+  <LaunchScheduler_SettingsOverlayOpacityDesc>調整時鐘、圓環進度條與乘員圖示的不透明度。</LaunchScheduler_SettingsOverlayOpacityDesc>
+  <LaunchScheduler_SettingsShuttleInstantUnload>穿梭機降落時全員同時下機</LaunchScheduler_SettingsShuttleInstantUnload>
+  <LaunchScheduler_SettingsShuttleInstantUnloadDesc>玩家穿梭機著陸時，立即讓所有人類乘客一起下機（貨物與動物保留在機內）。</LaunchScheduler_SettingsShuttleInstantUnloadDesc>
+  <LaunchScheduler_BeaconPadReady>降落坪已生效（{0}×{1}，可停 {2} 架穿梭機）</LaunchScheduler_BeaconPadReady>
+  <LaunchScheduler_BeaconWaitingCorners>等待中：在四角放置 4 個信標即可啟用（最小 5×5）</LaunchScheduler_BeaconWaitingCorners>
+  <LaunchScheduler_ReturnToBase>返回基地</LaunchScheduler_ReturnToBase>
+  <LaunchScheduler_ReturnToBaseDesc>開啟裝載介面，確認後自動預約返回射程內基地的空閒降落坪（未放置信標時選擇空地）。</LaunchScheduler_ReturnToBaseDesc>
+  <LaunchScheduler_ReturnBaseOption>{0}（{1} 處降落坪）</LaunchScheduler_ReturnBaseOption>
+  <LaunchScheduler_ReturnBaseOptionNoBeacon>{0}（無信標・降落至空地）</LaunchScheduler_ReturnBaseOptionNoBeacon>
+  <LaunchScheduler_ReturnNoBaseInRange>找不到可返回的玩家基地地圖。</LaunchScheduler_ReturnNoBaseInRange>
+  <LaunchScheduler_ReturnOutOfRange>燃料或射程不足，無法抵達任何基地。</LaunchScheduler_ReturnOutOfRange>
+  <LaunchScheduler_ReturnBaseMissing>找不到目標基地地圖。</LaunchScheduler_ReturnBaseMissing>
+  <LaunchScheduler_ReturnNoSpace>降落坪被佔用，且附近無可用降落空間。</LaunchScheduler_ReturnNoSpace>
+  <LaunchScheduler_ReturnNoOpenSpace>目標基地沒有可用的空地可供降落，請放置穿梭機降落信標。</LaunchScheduler_ReturnNoOpenSpace>
+  <LaunchScheduler_ReturnDestMarker>{0}（降落坪）</LaunchScheduler_ReturnDestMarker>
+  <LaunchScheduler_ReturnDestFallback>{0}（降落坪附近）</LaunchScheduler_ReturnDestFallback>
+  <LaunchScheduler_ReturnDestOpenSpot>{0}（空地）</LaunchScheduler_ReturnDestOpenSpot>
+  <LaunchScheduler_ReturnScheduled>已預約返回 {0}。</LaunchScheduler_ReturnScheduled>
+  <LaunchScheduler_ReturnScheduledNoBeacon>未偵測到降落坪，已預約返回 {0} 的空地（在四角放置 4 個信標可指定位置）。</LaunchScheduler_ReturnScheduledNoBeacon>
+  <LaunchScheduler_MarkerAutoUnload>自動卸載貨物</LaunchScheduler_MarkerAutoUnload>
+  <LaunchScheduler_MarkerAutoUnloadDesc>穿梭機降落在此降落坪時，自動卸下機內所有貨物。</LaunchScheduler_MarkerAutoUnloadDesc>
+  <LaunchScheduler_MarkerAutoUnloadOn>自動卸貨：開啟</LaunchScheduler_MarkerAutoUnloadOn>
+  <LaunchScheduler_CatDisplay>顯示與介面</LaunchScheduler_CatDisplay>
+  <LaunchScheduler_CatCamera>鏡頭切換</LaunchScheduler_CatCamera>
+  <LaunchScheduler_CatLoading>裝載與操作</LaunchScheduler_CatLoading>
+  <LaunchScheduler_CatShuttle>穿梭機</LaunchScheduler_CatShuttle>
+  <LaunchScheduler_CatOther>其他</LaunchScheduler_CatOther>
+  <LaunchScheduler_SettingsParkingPriority>自動降落朝向優先</LaunchScheduler_SettingsParkingPriority>
+  <LaunchScheduler_SettingsParkingHorizontal>優先橫向停放</LaunchScheduler_SettingsParkingHorizontal>
+  <LaunchScheduler_SettingsParkingVertical>優先縱向停放</LaunchScheduler_SettingsParkingVertical>
+  <LaunchScheduler_SettingsHorizDir>橫向朝向</LaunchScheduler_SettingsHorizDir>
+  <LaunchScheduler_SettingsVertDir>縱向朝向</LaunchScheduler_SettingsVertDir>
+  <LaunchScheduler_SettingsRotEast>朝右／東（艙門：下）</LaunchScheduler_SettingsRotEast>
+  <LaunchScheduler_SettingsRotWest>朝左／西（艙門：上）</LaunchScheduler_SettingsRotWest>
+  <LaunchScheduler_SettingsRotNorth>朝上／北（艙門：右）</LaunchScheduler_SettingsRotNorth>
+  <LaunchScheduler_SettingsRotSouth>朝下／南（艙門：左）</LaunchScheduler_SettingsRotSouth>
+  <LaunchScheduler_SettingsParkingPreview>預覽：優先 {0}，空間不足時嘗試 {1}。</LaunchScheduler_SettingsParkingPreview>
+  <LaunchScheduler_BeaconPadRoofed>存在屋頂：{0} 格（無法在屋頂下降落）</LaunchScheduler_BeaconPadRoofed>
+  <LaunchScheduler_SettingsShowOccupantBadge>顯示乘員圖示</LaunchScheduler_SettingsShowOccupantBadge>
+  <LaunchScheduler_SettingsShowOccupantBadgeDesc>當運輸艙或穿梭機內有人或等待登機時，在右上角顯示人形圖示。</LaunchScheduler_SettingsShowOccupantBadgeDesc>
+  <LaunchScheduler_SettingsShowRoundBar>顯示圓環進度與倒數計時</LaunchScheduler_SettingsShowRoundBar>
+  <LaunchScheduler_SettingsShowRoundBarDesc>在運輸艙或穿梭機右下角顯示裝載進度圓環與發射倒數時鐘。</LaunchScheduler_SettingsShowRoundBarDesc>
+</LanguageData>

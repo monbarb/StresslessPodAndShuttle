@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <LaunchScheduler_LandingMarker.label>Посадочный маяк шаттла</LaunchScheduler_LandingMarker.label>
+  <LaunchScheduler_LandingMarker.description>Маяк для обозначения углов посадочной площадки шаттла (устанавливается как ванильный маяк корабля, но светится голубым). Разместите 4 маяка по углам свободной зоны, чтобы создать площадку (мин. размер 5×5). Площадки используются в порядке создания; при выборе маяка можно включить автовыгрузку.</LaunchScheduler_LandingMarker.description>
+</LanguageData>
