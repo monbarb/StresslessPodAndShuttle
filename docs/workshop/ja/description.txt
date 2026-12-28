@@ -34,4 +34,4 @@
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]
 
-※この MOD の制作には AI も使用しています。
+AIアシストで制作しました。

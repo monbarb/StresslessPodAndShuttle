@@ -34,4 +34,4 @@ QoL mod that streamlines drop pod and shuttle loading, launching, returning, and
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]
 
-Note: AI tools were also used in the creation of this mod.
+Made with AI assistance.

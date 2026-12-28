@@ -61,4 +61,4 @@ Configure everything in **Options → Mod Settings → Stressless Pod and Shuttl
 
 ---
 
-Note: AI tools were also used in the creation of this mod.
+Made with AI assistance.

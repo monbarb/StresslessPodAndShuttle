@@ -34,4 +34,4 @@ QoL-мод для удобной погрузки, запуска, возвра�
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]
 
-Примечание: при создании этого мода также использовался ИИ.
+Создано с помощью ИИ.
