@@ -29,7 +29,7 @@ QoL mod that streamlines drop pod and shuttle loading, launching, returning, and
 [*] RimWorld 1.6 / 1.7
 [*] Required: Harmony
 [*] Odyssey: Optional (drop pods work without it)
-[*] Safe mid-save / Languages: EN, JA, ZH-CN, ZH-TW, KO, RU
+[*] Safe mid-save / English supported
 [/list]
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]

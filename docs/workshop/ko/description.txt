@@ -29,7 +29,7 @@
 [*] RimWorld 1.6 / 1.7
 [*] 필수: Harmony
 [*] Odyssey: 선택 (없어도 수송 포드 기능 작동)
-[*] 중간 도입·제거 가능 / 6개 언어 지원 (영·일·중간·중번·한·러)
+[*] 중간 도입·제거 가능 / 한국어 지원
 [/list]
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]

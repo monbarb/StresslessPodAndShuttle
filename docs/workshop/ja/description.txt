@@ -29,7 +29,7 @@
 [*] RimWorld 1.6 / 1.7
 [*] 必須：Harmony
 [*] Odyssey：任意（なくてもドロップポッド機能は動作）
-[*] 途中導入・削除：可 ／ 6言語対応（日・英・簡・繁・韓・露）
+[*] 途中導入・削除：可 ／ 日本語対応
 [/list]
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]

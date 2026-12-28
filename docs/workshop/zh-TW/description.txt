@@ -29,7 +29,7 @@
 [*] RimWorld 1.6 / 1.7
 [*] 必需：Harmony
 [*] Odyssey：可選（無 DLC 也可使用運輸艙功能）
-[*] 支援中途增刪 ／ 支援6種語言（英・日・簡・繁・韓・俄）
+[*] 支援中途增刪 ／ 支援繁體中文
 [/list]
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]
