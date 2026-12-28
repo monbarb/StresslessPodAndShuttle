@@ -9,7 +9,10 @@
     <li>1.7</li>
   </supportedVersions>
   <modVersion>1.1.0</modVersion>
-  <description>Adds a dedicated auto-launch gizmo to transport pods and Odyssey shuttles. Choose cargo, pawns, and destination in one seamless flow—background world pre-warming eliminates world map loading lag while you pick cargo, and once loading finishes, a smooth 1-second clock gauge fills before automatic liftoff.</description>
+  <description>Adds a dedicated auto-launch gizmo to transport pods and Odyssey shuttles. Choose cargo, pawns, and destination in one seamless flow—background world pre-warming eliminates world map loading lag while you pick cargo, and once loading finishes, a smooth 1-second clock gauge fills before automatic liftoff.
+
+Requirements: Harmony is required. Odyssey DLC is optional (drop pod features work without Odyssey; shuttle and orbital return features require Odyssey).
+Languages: English, Japanese, Simplified Chinese, Traditional Chinese, Korean, Russian.</description>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
