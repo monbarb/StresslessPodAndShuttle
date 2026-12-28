@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LaunchScheduler_ScheduleLaunch>Auto-launch</LaunchScheduler_ScheduleLaunch>
+  <LaunchScheduler_ScheduleGroup>Auto-launch group</LaunchScheduler_ScheduleGroup>
+  <LaunchScheduler_ScheduleLaunchDesc>Select cargo and pawns to load, then choose a destination right away. The transporter launches automatically as soon as loading completes.</LaunchScheduler_ScheduleLaunchDesc>
+  <LaunchScheduler_ScheduleGroupDesc>Select cargo and pawns to load into the selected transporters, then choose a destination right away. The group launches automatically as soon as loading completes.</LaunchScheduler_ScheduleGroupDesc>
+  <LaunchScheduler_CancelSchedule>Cancel auto-launch</LaunchScheduler_CancelSchedule>
+  <LaunchScheduler_CancelScheduleDesc>Cancel the scheduled automatic launch while keeping the current loading process.</LaunchScheduler_CancelScheduleDesc>
+  <LaunchScheduler_InspectScheduled>Launch scheduled: {0}</LaunchScheduler_InspectScheduled>
+  <LaunchScheduler_PreCheckFailed>Could not schedule launch: {0}</LaunchScheduler_PreCheckFailed>
+  <LaunchScheduler_AutoLaunchAborted>Scheduled launch aborted: {0}</LaunchScheduler_AutoLaunchAborted>
+  <LaunchScheduler_ReasonOutOfRange>Destination is out of launch range ({0} tiles, max {1}).</LaunchScheduler_ReasonOutOfRange>
+  <LaunchScheduler_ReasonInsufficientFuel>Insufficient fuel to reach the destination (need {0}, have {1}).</LaunchScheduler_ReasonInsufficientFuel>
+  <LaunchScheduler_ReasonInvalidDestination>Destination or arrival action is no longer valid.</LaunchScheduler_ReasonInvalidDestination>
+  <LaunchScheduler_ReasonNotSpawned>Transporter or map is no longer valid.</LaunchScheduler_ReasonNotSpawned>
+  <LaunchScheduler_PodOverCapacity>Split across the pods, {0} kg does not fit within a single pod's capacity ({1} kg). Remove some cargo or pawns.</LaunchScheduler_PodOverCapacity>
+  <LaunchScheduler_SettingsDebugMessages>Show debug messages</LaunchScheduler_SettingsDebugMessages>
+  <LaunchScheduler_SettingsDebugMessagesDesc>Show extra diagnostic messages at top-left, such as empty pods left behind (OFF recommended).</LaunchScheduler_SettingsDebugMessagesDesc>
+  <LaunchScheduler_EmptyPodsLeftBehind>{0} empty pod(s) were left behind; only the pods with cargo launched.</LaunchScheduler_EmptyPodsLeftBehind>
+  <LaunchScheduler_Rebalanced>Before launch, weight was rebalanced: {0} kg moved to other pods.</LaunchScheduler_Rebalanced>
+  <LaunchScheduler_SettingsTimeoutLabel>Loading timeout prompt: {0}</LaunchScheduler_SettingsTimeoutLabel>
+  <LaunchScheduler_SettingsTimeoutOff>Off</LaunchScheduler_SettingsTimeoutOff>
+  <LaunchScheduler_SettingsTimeoutHours>{0}h</LaunchScheduler_SettingsTimeoutHours>
+  <LaunchScheduler_SettingsTimeoutDesc>Ask whether to launch as-is if scheduled loading has not finished within the time limit.</LaunchScheduler_SettingsTimeoutDesc>
+  <LaunchScheduler_TimeoutNothingLoaded>Nothing is loaded yet, so the launch cannot proceed. Schedule cancelled.</LaunchScheduler_TimeoutNothingLoaded>
+  <LaunchScheduler_SettingsKeepView>On auto-launch: keep current view</LaunchScheduler_SettingsKeepView>
+  <LaunchScheduler_SettingsKeepViewDesc>Do not switch to the launch map when an automated launch triggers while viewing another map or the world map.</LaunchScheduler_SettingsKeepViewDesc>
+  <LaunchScheduler_SettingsKeepHomeArrival>On base arrival: keep current view</LaunchScheduler_SettingsKeepHomeArrival>
+  <LaunchScheduler_SettingsKeepHomeArrivalDesc>Do not auto-jump the camera to your home base when pods or shuttles land there.</LaunchScheduler_SettingsKeepHomeArrivalDesc>
+  <LaunchScheduler_SettingsSkipAwayJump>On away arrival: keep current view</LaunchScheduler_SettingsSkipAwayJump>
+  <LaunchScheduler_SettingsSkipAwayJumpDesc>Do not auto-jump to enemy bases or ruins on arrival (OFF recommended).</LaunchScheduler_SettingsSkipAwayJumpDesc>
+  <LaunchScheduler_SettingsSkipLeaving>On away launch: keep current view</LaunchScheduler_SettingsSkipLeaving>
+  <LaunchScheduler_SettingsSkipLeavingDesc>Do not force-switch the view to the launch map when launching from an away map (liftoff animation still plays).</LaunchScheduler_SettingsSkipLeavingDesc>
+  <LaunchScheduler_SettingsShiftMultiSelect>{0}-click range multi-select</LaunchScheduler_SettingsShiftMultiSelect>
+  <LaunchScheduler_SettingsShiftMultiSelectDesc>Hold {0} and click in the loading dialog to select or clear a range of items at once.</LaunchScheduler_SettingsShiftMultiSelectDesc>
+  <LaunchScheduler_SettingsMultiSelectKey>Multi-select modifier key</LaunchScheduler_SettingsMultiSelectKey>
+  <LaunchScheduler_SettingsResetDefault>Reset to defaults</LaunchScheduler_SettingsResetDefault>
+  <LaunchScheduler_QuickBoard>Board {0}</LaunchScheduler_QuickBoard>
+  <LaunchScheduler_QuickBoardMulti>Board {1} selected into {0}</LaunchScheduler_QuickBoardMulti>
+  <LaunchScheduler_QuickBoardSchedule>Board {0} and schedule launch</LaunchScheduler_QuickBoardSchedule>
+  <LaunchScheduler_QuickBoardScheduleMulti>Board {1} selected into {0} and schedule launch</LaunchScheduler_QuickBoardScheduleMulti>
+  <LaunchScheduler_QuickBoardOverweight>over mass limit</LaunchScheduler_QuickBoardOverweight>
+  <LaunchScheduler_ConfirmContentsWillBeLost>Launching to this destination will destroy all contents. Schedule launch anyway?</LaunchScheduler_ConfirmContentsWillBeLost>
+  <LaunchScheduler_LaunchNow>Launch as-is</LaunchScheduler_LaunchNow>
+  <LaunchScheduler_LaunchNowDesc>Stop waiting for the rest of the cargo and launch immediately with what is already loaded.</LaunchScheduler_LaunchNowDesc>
+  <LaunchScheduler_SettingsOverlayOpacity>Overlay opacity: {0}%</LaunchScheduler_SettingsOverlayOpacity>
+  <LaunchScheduler_SettingsOverlayOpacityDesc>Adjust the opacity of the clock, progress ring, and occupant icons.</LaunchScheduler_SettingsOverlayOpacityDesc>
+  <LaunchScheduler_SettingsShuttleInstantUnload>Instant shuttle disembark</LaunchScheduler_SettingsShuttleInstantUnload>
+  <LaunchScheduler_SettingsShuttleInstantUnloadDesc>Disembark all humanlike passengers together when a player shuttle lands (cargo and animals stay aboard).</LaunchScheduler_SettingsShuttleInstantUnloadDesc>
+  <LaunchScheduler_BeaconPadReady>Landing pad active ({0}x{1}, fits {2} shuttle(s))</LaunchScheduler_BeaconPadReady>
+  <LaunchScheduler_BeaconWaitingCorners>Waiting: place 4 beacons at corners (min 5x5)</LaunchScheduler_BeaconWaitingCorners>
+  <LaunchScheduler_ReturnToBase>Return to base</LaunchScheduler_ReturnToBase>
+  <LaunchScheduler_ReturnToBaseDesc>Open the loading dialog and automatically schedule return to the earliest free shuttle landing beacon pad (or an open spot if none are placed).</LaunchScheduler_ReturnToBaseDesc>
+  <LaunchScheduler_ReturnBaseOption>{0} ({1} pads)</LaunchScheduler_ReturnBaseOption>
+  <LaunchScheduler_ReturnBaseOptionNoBeacon>{0} (no beacons - open spot)</LaunchScheduler_ReturnBaseOptionNoBeacon>
+  <LaunchScheduler_ReturnNoBaseInRange>No player base map found to return to.</LaunchScheduler_ReturnNoBaseInRange>
+  <LaunchScheduler_ReturnOutOfRange>Not enough fuel or range to reach any player base.</LaunchScheduler_ReturnOutOfRange>
+  <LaunchScheduler_ReturnBaseMissing>Return base map not found.</LaunchScheduler_ReturnBaseMissing>
+  <LaunchScheduler_ReturnNoSpace>Landing pad blocked and no space nearby.</LaunchScheduler_ReturnNoSpace>
+  <LaunchScheduler_ReturnNoOpenSpace>No open landing space found at the destination base. Place shuttle landing beacons there.</LaunchScheduler_ReturnNoOpenSpace>
+  <LaunchScheduler_ReturnDestMarker>{0} (landing pad)</LaunchScheduler_ReturnDestMarker>
+  <LaunchScheduler_ReturnDestFallback>{0} (near landing pad)</LaunchScheduler_ReturnDestFallback>
+  <LaunchScheduler_ReturnDestOpenSpot>{0} (open spot)</LaunchScheduler_ReturnDestOpenSpot>
+  <LaunchScheduler_ReturnScheduled>Return scheduled to {0}.</LaunchScheduler_ReturnScheduled>
+  <LaunchScheduler_ReturnScheduledNoBeacon>No shuttle landing pad found; return scheduled to an open spot at {0} (place 4 beacons at corners to choose the spot).</LaunchScheduler_ReturnScheduledNoBeacon>
+  <LaunchScheduler_MarkerAutoUnload>Auto-unload cargo</LaunchScheduler_MarkerAutoUnload>
+  <LaunchScheduler_MarkerAutoUnloadDesc>Automatically unload all cargo items when a shuttle lands on this pad.</LaunchScheduler_MarkerAutoUnloadDesc>
+  <LaunchScheduler_MarkerAutoUnloadOn>Auto-unload: ON</LaunchScheduler_MarkerAutoUnloadOn>
+  <LaunchScheduler_CatDisplay>Display &amp; UI</LaunchScheduler_CatDisplay>
+  <LaunchScheduler_CatCamera>Camera Transitions</LaunchScheduler_CatCamera>
+  <LaunchScheduler_CatLoading>Loading &amp; Controls</LaunchScheduler_CatLoading>
+  <LaunchScheduler_CatShuttle>Shuttle</LaunchScheduler_CatShuttle>
+  <LaunchScheduler_CatOther>Other</LaunchScheduler_CatOther>
+  <LaunchScheduler_SettingsParkingPriority>Auto-parking priority</LaunchScheduler_SettingsParkingPriority>
+  <LaunchScheduler_SettingsParkingHorizontal>Horizontal first</LaunchScheduler_SettingsParkingHorizontal>
+  <LaunchScheduler_SettingsParkingVertical>Vertical first</LaunchScheduler_SettingsParkingVertical>
+  <LaunchScheduler_SettingsHorizDir>Horizontal facing</LaunchScheduler_SettingsHorizDir>
+  <LaunchScheduler_SettingsVertDir>Vertical facing</LaunchScheduler_SettingsVertDir>
+  <LaunchScheduler_SettingsRotEast>Right / East (door: South)</LaunchScheduler_SettingsRotEast>
+  <LaunchScheduler_SettingsRotWest>Left / West (door: North)</LaunchScheduler_SettingsRotWest>
+  <LaunchScheduler_SettingsRotNorth>Up / North (door: East)</LaunchScheduler_SettingsRotNorth>
+  <LaunchScheduler_SettingsRotSouth>Down / South (door: West)</LaunchScheduler_SettingsRotSouth>
+  <LaunchScheduler_SettingsParkingPreview>Preview: Prefer {0}; fall back to {1} if it does not fit.</LaunchScheduler_SettingsParkingPreview>
+  <LaunchScheduler_BeaconPadRoofed>Roofed: {0} tiles (cannot land under roof)</LaunchScheduler_BeaconPadRoofed>
+  <LaunchScheduler_SettingsShowOccupantBadge>Show occupant icons</LaunchScheduler_SettingsShowOccupantBadge>
+  <LaunchScheduler_SettingsShowOccupantBadgeDesc>Show occupant icons at the top-right of pods and shuttles when pawns are aboard or waiting to board.</LaunchScheduler_SettingsShowOccupantBadgeDesc>
+  <LaunchScheduler_SettingsShowRoundBar>Show progress ring &amp; countdown clock</LaunchScheduler_SettingsShowRoundBar>
+  <LaunchScheduler_SettingsShowRoundBarDesc>Show the circular loading progress ring and pre-launch countdown clock at the bottom-right of pods and shuttles.</LaunchScheduler_SettingsShowRoundBarDesc>
+</LanguageData>

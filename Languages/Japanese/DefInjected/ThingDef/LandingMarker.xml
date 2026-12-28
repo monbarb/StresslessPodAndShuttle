@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <LaunchScheduler_LandingMarker.label>シャトル着陸ビーコン</LaunchScheduler_LandingMarker.label>
+  <LaunchScheduler_LandingMarker.description>シャトル着陸エリアの四隅を示すビーコンです（バニラの宇宙船着陸ビーコンと同じ設置式・ライトのみ水色）。空きエリアの四隅に4つ設置すると着陸パッドになります（最小サイズ 5×5）。パッドが完成した順に内部で優先利用され、ビーコン選択から自動荷降ろしを切り替えられます。</LaunchScheduler_LandingMarker.description>
+</LanguageData>

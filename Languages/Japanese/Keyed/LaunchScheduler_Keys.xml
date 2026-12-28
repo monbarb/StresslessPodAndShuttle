@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <LaunchScheduler_ScheduleLaunch>自動発射を予約</LaunchScheduler_ScheduleLaunch>
+  <LaunchScheduler_ScheduleGroup>グループ自動発射</LaunchScheduler_ScheduleGroup>
+  <LaunchScheduler_ScheduleLaunchDesc>積み荷とポーンを選んだ直後に目的地を指定します。積載が完了すると自動的に発射されます。</LaunchScheduler_ScheduleLaunchDesc>
+  <LaunchScheduler_ScheduleGroupDesc>選択中の輸送ポッド群に積み荷とポーンを選んだ直後に目的地を指定します。積載が完了すると自動的に一斉発射されます。</LaunchScheduler_ScheduleGroupDesc>
+  <LaunchScheduler_CancelSchedule>自動発射を解除</LaunchScheduler_CancelSchedule>
+  <LaunchScheduler_CancelScheduleDesc>積載は継続したまま、自動発射の予約だけを解除します。</LaunchScheduler_CancelScheduleDesc>
+  <LaunchScheduler_InspectScheduled>自動発射予約中: {0}</LaunchScheduler_InspectScheduled>
+  <LaunchScheduler_PreCheckFailed>発射予約を作成できませんでした: {0}</LaunchScheduler_PreCheckFailed>
+  <LaunchScheduler_AutoLaunchAborted>自動射出を中止しました: {0}</LaunchScheduler_AutoLaunchAborted>
+  <LaunchScheduler_ReasonOutOfRange>目的地が射程外です（距離 {0} タイル、最大 {1} タイル）。</LaunchScheduler_ReasonOutOfRange>
+  <LaunchScheduler_ReasonInsufficientFuel>燃料が不足しています（必要 {0}、現在 {1}）。</LaunchScheduler_ReasonInsufficientFuel>
+  <LaunchScheduler_ReasonInvalidDestination>目的地または着弾アクションが無効になりました。</LaunchScheduler_ReasonInvalidDestination>
+  <LaunchScheduler_ReasonNotSpawned>輸送機またはマップが無効になりました。</LaunchScheduler_ReasonNotSpawned>
+  <LaunchScheduler_PodOverCapacity>ポッドに分けて積むと、1台の積載量（{1} kg）に収まらない分が {0} kg あります。積み荷か人数を減らしてください。</LaunchScheduler_PodOverCapacity>
+  <LaunchScheduler_SettingsDebugMessages>デバッグ通知を表示</LaunchScheduler_SettingsDebugMessages>
+  <LaunchScheduler_SettingsDebugMessagesDesc>空ポッドを残した際の通知など、確認用メッセージを左上に表示します（通常はOFF推奨）。</LaunchScheduler_SettingsDebugMessagesDesc>
+  <LaunchScheduler_EmptyPodsLeftBehind>空のポッド {0} 台は発射せずに残しました（中身のあるポッドだけ発射します）。</LaunchScheduler_EmptyPodsLeftBehind>
+  <LaunchScheduler_Rebalanced>発射前に重さを調整しました：{0} kg をほかのポッドへ移しました。</LaunchScheduler_Rebalanced>
+  <LaunchScheduler_SettingsTimeoutLabel>積載タイムアウト確認：{0}</LaunchScheduler_SettingsTimeoutLabel>
+  <LaunchScheduler_SettingsTimeoutOff>出さない</LaunchScheduler_SettingsTimeoutOff>
+  <LaunchScheduler_SettingsTimeoutHours>{0}時間</LaunchScheduler_SettingsTimeoutHours>
+  <LaunchScheduler_SettingsTimeoutDesc>予約から指定した時間がたっても積載が終わらないとき、そのまま発射するか確認します。</LaunchScheduler_SettingsTimeoutDesc>
+  <LaunchScheduler_TimeoutNothingLoaded>まだ何も積み込まれていないため射出できません。予約をキャンセルしました。</LaunchScheduler_TimeoutNothingLoaded>
+  <LaunchScheduler_SettingsKeepView>予約発射時：今の画面を維持</LaunchScheduler_SettingsKeepView>
+  <LaunchScheduler_SettingsKeepViewDesc>別マップや惑星地図を見ているとき、予約発射で発射元マップへ視点を切り替えません。</LaunchScheduler_SettingsKeepViewDesc>
+  <LaunchScheduler_SettingsKeepHomeArrival>拠点着陸時：今の画面を維持</LaunchScheduler_SettingsKeepHomeArrival>
+  <LaunchScheduler_SettingsKeepHomeArrivalDesc>自分の拠点にポッドやシャトルが着陸したとき、拠点マップへ自動で視点を移しません。</LaunchScheduler_SettingsKeepHomeArrivalDesc>
+  <LaunchScheduler_SettingsSkipAwayJump>遠征先着陸時：今の画面を維持</LaunchScheduler_SettingsSkipAwayJump>
+  <LaunchScheduler_SettingsSkipAwayJumpDesc>敵拠点や遺跡へ着陸したとき、着陸地点へ自動で視点を移しません（OFF推奨）。</LaunchScheduler_SettingsSkipAwayJumpDesc>
+  <LaunchScheduler_SettingsSkipLeaving>遠征先からの発進時：今の画面を維持</LaunchScheduler_SettingsSkipLeaving>
+  <LaunchScheduler_SettingsSkipLeavingDesc>拠点以外の遠征先マップから発進するとき、発射元マップへ視点を強制切替しません（離陸演出はそのまま再生されます）。</LaunchScheduler_SettingsSkipLeavingDesc>
+  <LaunchScheduler_SettingsShiftMultiSelect>{0}＋クリックで一括範囲選択</LaunchScheduler_SettingsShiftMultiSelect>
+  <LaunchScheduler_SettingsShiftMultiSelectDesc>積載画面で {0} を押しながらクリックすると、範囲内のアイテムをまとめて選択・解除できます。</LaunchScheduler_SettingsShiftMultiSelectDesc>
+  <LaunchScheduler_SettingsMultiSelectKey>複数選択に使うキー</LaunchScheduler_SettingsMultiSelectKey>
+  <LaunchScheduler_SettingsResetDefault>初期設定に戻す</LaunchScheduler_SettingsResetDefault>
+  <LaunchScheduler_QuickBoard>{0} に乗せる</LaunchScheduler_QuickBoard>
+  <LaunchScheduler_QuickBoardMulti>選択中の {1} 人を {0} に乗せる</LaunchScheduler_QuickBoardMulti>
+  <LaunchScheduler_QuickBoardSchedule>{0} に乗せて発射予約</LaunchScheduler_QuickBoardSchedule>
+  <LaunchScheduler_QuickBoardScheduleMulti>選択中の {1} 人を {0} に乗せて発射予約</LaunchScheduler_QuickBoardScheduleMulti>
+  <LaunchScheduler_QuickBoardOverweight>重量超過</LaunchScheduler_QuickBoardOverweight>
+  <LaunchScheduler_ConfirmContentsWillBeLost>この目的地に発射すると、積み荷はすべて失われます。このまま発射予約しますか？</LaunchScheduler_ConfirmContentsWillBeLost>
+  <LaunchScheduler_LaunchNow>今の状態で発射</LaunchScheduler_LaunchNow>
+  <LaunchScheduler_LaunchNowDesc>積込完了を待たず、今入っている荷物・人員だけで予約した目的地へ発射します。</LaunchScheduler_LaunchNowDesc>
+  <LaunchScheduler_SettingsOverlayOpacity>オーバーレイの不透明度：{0}%</LaunchScheduler_SettingsOverlayOpacity>
+  <LaunchScheduler_SettingsOverlayOpacityDesc>時計・円周ゲージ・搭乗アイコンの表示の濃さを調整します。</LaunchScheduler_SettingsOverlayOpacityDesc>
+  <LaunchScheduler_SettingsShuttleInstantUnload>シャトル着陸時に乗員を一斉下船</LaunchScheduler_SettingsShuttleInstantUnload>
+  <LaunchScheduler_SettingsShuttleInstantUnloadDesc>プレイヤーシャトルが着陸したとき、乗っている人間ポーンを全員まとめて降ろします（荷物や動物は残ります）。</LaunchScheduler_SettingsShuttleInstantUnloadDesc>
+  <LaunchScheduler_BeaconPadReady>着陸パッド有効（{0}×{1}・シャトル {2}台分）</LaunchScheduler_BeaconPadReady>
+  <LaunchScheduler_BeaconWaitingCorners>待機中：四隅に4つ設置すると有効（最小 5×5）</LaunchScheduler_BeaconWaitingCorners>
+  <LaunchScheduler_ReturnToBase>拠点に戻る</LaunchScheduler_ReturnToBase>
+  <LaunchScheduler_ReturnToBaseDesc>積載画面を開き、確定すると範囲内の拠点の空きシャトル着陸ビーコンパッド（未設置時は空き地）へ帰還予約します。</LaunchScheduler_ReturnToBaseDesc>
+  <LaunchScheduler_ReturnBaseOption>{0}（パッド {1}箇所）</LaunchScheduler_ReturnBaseOption>
+  <LaunchScheduler_ReturnBaseOptionNoBeacon>{0}（ビーコン未設置・空き地に着陸）</LaunchScheduler_ReturnBaseOptionNoBeacon>
+  <LaunchScheduler_ReturnNoBaseInRange>帰還先の拠点マップが見つかりません。</LaunchScheduler_ReturnNoBaseInRange>
+  <LaunchScheduler_ReturnOutOfRange>燃料または射程が足りず、拠点へ届きません。</LaunchScheduler_ReturnOutOfRange>
+  <LaunchScheduler_ReturnBaseMissing>帰還先の拠点マップが見つかりません。</LaunchScheduler_ReturnBaseMissing>
+  <LaunchScheduler_ReturnNoSpace>着陸パッドが塞がっており、付近の着陸スペースも見つかりません。</LaunchScheduler_ReturnNoSpace>
+  <LaunchScheduler_ReturnNoOpenSpace>帰還先の拠点に着陸できる空き地が見つかりません。シャトル着陸ビーコンを設置してください。</LaunchScheduler_ReturnNoOpenSpace>
+  <LaunchScheduler_ReturnDestMarker>{0}（着陸パッド）</LaunchScheduler_ReturnDestMarker>
+  <LaunchScheduler_ReturnDestFallback>{0}（着陸パッド付近）</LaunchScheduler_ReturnDestFallback>
+  <LaunchScheduler_ReturnDestOpenSpot>{0}（空き地）</LaunchScheduler_ReturnDestOpenSpot>
+  <LaunchScheduler_ReturnScheduled>{0} へ帰還予約しました。</LaunchScheduler_ReturnScheduled>
+  <LaunchScheduler_ReturnScheduledNoBeacon>シャトル着陸ビーコン未設置のため {0} の空き地へ帰還予約しました（位置指定するには4隅にビーコンを設置してください）。</LaunchScheduler_ReturnScheduledNoBeacon>
+  <LaunchScheduler_MarkerAutoUnload>積荷を自動でおろす</LaunchScheduler_MarkerAutoUnload>
+  <LaunchScheduler_MarkerAutoUnloadDesc>この着陸パッドに着いたとき、積んでいるアイテムを自動で降ろします。</LaunchScheduler_MarkerAutoUnloadDesc>
+  <LaunchScheduler_MarkerAutoUnloadOn>自動荷降ろし：ON</LaunchScheduler_MarkerAutoUnloadOn>
+  <LaunchScheduler_CatDisplay>表示・UI</LaunchScheduler_CatDisplay>
+  <LaunchScheduler_CatCamera>画面遷移</LaunchScheduler_CatCamera>
+  <LaunchScheduler_CatLoading>積載・操作</LaunchScheduler_CatLoading>
+  <LaunchScheduler_CatShuttle>シャトル</LaunchScheduler_CatShuttle>
+  <LaunchScheduler_CatOther>その他</LaunchScheduler_CatOther>
+  <LaunchScheduler_SettingsParkingPriority>自動着陸時の配置優先</LaunchScheduler_SettingsParkingPriority>
+  <LaunchScheduler_SettingsParkingHorizontal>横置き優先</LaunchScheduler_SettingsParkingHorizontal>
+  <LaunchScheduler_SettingsParkingVertical>縦置き優先</LaunchScheduler_SettingsParkingVertical>
+  <LaunchScheduler_SettingsHorizDir>横置き時の向き</LaunchScheduler_SettingsHorizDir>
+  <LaunchScheduler_SettingsVertDir>縦置き時の向き</LaunchScheduler_SettingsVertDir>
+  <LaunchScheduler_SettingsRotEast>右向き（昇降口：下）</LaunchScheduler_SettingsRotEast>
+  <LaunchScheduler_SettingsRotWest>左向き（昇降口：上）</LaunchScheduler_SettingsRotWest>
+  <LaunchScheduler_SettingsRotNorth>上向き（昇降口：右）</LaunchScheduler_SettingsRotNorth>
+  <LaunchScheduler_SettingsRotSouth>下向き（昇降口：左）</LaunchScheduler_SettingsRotSouth>
+  <LaunchScheduler_SettingsParkingPreview>プレビュー：{0} を優先し、入らない場合は {1} を試します。</LaunchScheduler_SettingsParkingPreview>
+  <LaunchScheduler_BeaconPadRoofed>屋根あり: {0}マス（屋根の下には着陸できません）</LaunchScheduler_BeaconPadRoofed>
+  <LaunchScheduler_SettingsShowOccupantBadge>搭乗アイコン（人のマーク）を表示</LaunchScheduler_SettingsShowOccupantBadge>
+  <LaunchScheduler_SettingsShowOccupantBadgeDesc>ポッドやシャトルに人が搭乗中・搭乗待ちのとき、右上に人型アイコンを表示します。</LaunchScheduler_SettingsShowOccupantBadgeDesc>
+  <LaunchScheduler_SettingsShowRoundBar>円周ゲージ・時計オーバーレイを表示</LaunchScheduler_SettingsShowRoundBar>
+  <LaunchScheduler_SettingsShowRoundBarDesc>ポッドやシャトルの右下に、積載進捗リングと発射カウントダウン時計を表示します。</LaunchScheduler_SettingsShowRoundBarDesc>
+</LanguageData>

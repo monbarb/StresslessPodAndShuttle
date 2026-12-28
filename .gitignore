@@ -1,0 +1,6 @@
+*.pdb
+*.tmp
+obj/
+bin/
+.vs/
+docs/videos/*.mp4

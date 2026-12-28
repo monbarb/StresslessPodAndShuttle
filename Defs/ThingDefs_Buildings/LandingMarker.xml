@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>LaunchScheduler_LandingMarker</defName>
+    <label>shuttle landing beacon</label>
+    <description>Marks the corner of a shuttle landing area. Four of these placed at the corners of a clear area (minimum 5x5) create a return landing pad. Uses the same mechanics as the vanilla ship landing beacon with a cyan light. Pads are used internally in the order they are completed.</description>
+    <thingClass>LaunchScheduler.Building_LandingMarker</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Misc/ShuttleLandingBeaconBlue</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shadowData>
+        <volume>(0.3, 0.2, 0.3)</volume>
+        <offset>(0,0,-0.1)</offset>
+      </shadowData>
+      <damageData>
+        <rect>(0.2,0.2,0.6,0.6)</rect>
+      </damageData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <minifiedDef>MinifiedThing</minifiedDef>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <statBases>
+      <MaxHitPoints>75</MaxHitPoints>
+      <WorkToBuild>800</WorkToBuild>
+      <Flammability>0.5</Flammability>
+      <Mass>5</Mass>
+    </statBases>
+    <tickerType>Rare</tickerType>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <fillPercent>0.15</fillPercent>
+    <costList>
+      <Steel>40</Steel>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>5</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>1.2</glowRadius>
+        <glowColor>(28, 78, 96, 0)</glowColor>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+    </comps>
+    <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+    <displayNumbersBetweenSameDefDistRange>5~25</displayNumbersBetweenSameDefDistRange>
+    <pathCost>14</pathCost>
+    <designationCategory>Misc</designationCategory>
+    <uiOrder>2105</uiOrder>
+    <rotatable>false</rotatable>
+    <placeWorkers>
+      <li>LaunchScheduler.PlaceWorker_ShuttleLandingBeacon</li>
+    </placeWorkers>
+    <researchPrerequisites>
+      <li>Electricity</li>
+    </researchPrerequisites>
+  </ThingDef>
+</Defs>

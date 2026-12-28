@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>STRESSLESS POD AND SHUTTLE — Docs & Media Index</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(155deg, #101824 0%, #0d131c 48%, #0b1018 100%);
+    color: #d6e2ee;
+    font-family: 'Yu Gothic UI', 'Meiryo', 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.5;
+    padding: 28px 20px 48px;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px; }
+  header {
+    padding: 20px 24px;
+    background: rgba(20, 29, 42, 0.92);
+    border: 1px solid rgba(107, 211, 252, 0.28);
+    border-radius: 10px;
+  }
+  header h1 { font-size: 22px; color: #f2f7fc; letter-spacing: 0.4px; }
+  header p { margin-top: 6px; font-size: 13px; color: #9ab0c6; }
+  section {
+    padding: 20px 24px;
+    background: rgba(18, 26, 38, 0.9);
+    border: 1px solid rgba(145, 185, 225, 0.18);
+    border-radius: 10px;
+  }
+  h2 { font-size: 16px; color: #8ad6f8; margin-bottom: 14px; border-bottom: 1px solid rgba(145, 185, 225, 0.16); padding-bottom: 8px; }
+  .lang-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 10px;
+  }
+  .lang-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 12px 14px;
+    background: rgba(28, 40, 56, 0.8);
+    border: 1px solid rgba(145, 185, 225, 0.24);
+    border-radius: 8px;
+  }
+  .lang-card strong { color: #f0f6fc; font-size: 14px; }
+  .lang-card .code { color: #7f95ab; font-size: 11px; }
+  .btn-row { display: flex; gap: 6px; margin-top: 4px; flex-wrap: wrap; }
+  a.btn, button.btn {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid rgba(107, 211, 252, 0.35);
+    background: rgba(34, 96, 134, 0.35);
+    color: #dff4ff;
+  }
+  a.btn:hover, button.btn:hover { background: rgba(44, 126, 174, 0.55); border-color: #6bd3fc; }
+  a.btn.sub { background: rgba(40, 52, 68, 0.6); border-color: rgba(145, 185, 225, 0.25); color: #c4d4e4; }
+  .preview-bar { display: flex; align-items: center; justify-content: space-between; margin: 14px 0 10px; font-size: 13px; color: #b5c7d9; }
+  iframe.preview {
+    width: 100%;
+    height: 820px;
+    border: 1px solid rgba(107, 211, 252, 0.25);
+    border-radius: 8px;
+    background: #0d131c;
+  }
+  .media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+  }
+  .media-card {
+    background: rgba(24, 34, 48, 0.85);
+    border: 1px solid rgba(145, 185, 225, 0.2);
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .media-card h3 { font-size: 13.5px; color: #edf5fc; }
+  .media-card .meta { font-size: 11.5px; color: #8da2b8; }
+  .media-card video, .media-card img {
+    width: 100%;
+    border-radius: 6px;
+    background: #0a0f16;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .note { font-size: 12px; color: #95abc0; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>STRESSLESS POD AND SHUTTLE — 解説・メディアまとめ</h1>
+    <p>言語別の解説 HTML（幅 620px / Steam ワークショップ説明画像用）と、撮影したデモ動画・GIF の一覧ページです。</p>
+  </header>
+
+  <section>
+    <h2>1. 言語別 解説 HTML（overview/）</h2>
+    <div class="lang-grid">
+      <div class="lang-card">
+        <strong>日本語</strong>
+        <span class="code">overview_ja.html</span>
+        <div class="btn-row">
+          <button class="btn" onclick="preview('overview/overview_ja.html', '日本語 (JA)')">プレビュー</button>
+          <a class="btn sub" href="overview/overview_ja.html" target="_blank">開く</a>
+          <a class="btn sub" href="overview/overview_ja.html?capture=1" target="_blank">画像化用</a>
+        </div>
+      </div>
+      <div class="lang-card">
+        <strong>English</strong>
+        <span class="code">overview_en.html</span>
+        <div class="btn-row">
+          <button class="btn" onclick="preview('overview/overview_en.html', 'English (EN)')">プレビュー</button>
+          <a class="btn sub" href="overview/overview_en.html" target="_blank">開く</a>
+          <a class="btn sub" href="overview/overview_en.html?capture=1" target="_blank">画像化用</a>
+        </div>
+      </div>
+      <div class="lang-card">
+        <strong>简体中文</strong>
+        <span class="code">overview_zh.html</span>
+        <div class="btn-row">
+          <button class="btn" onclick="preview('overview/overview_zh.html', '简体中文 (ZH)')">プレビュー</button>
+          <a class="btn sub" href="overview/overview_zh.html" target="_blank">開く</a>
+          <a class="btn sub" href="overview/overview_zh.html?capture=1" target="_blank">画像化用</a>
+        </div>
+      </div>
+      <div class="lang-card">
+        <strong>繁體中文</strong>
+        <span class="code">overview_zh-TW.html</span>
+        <div class="btn-row">
+          <button class="btn" onclick="preview('overview/overview_zh-TW.html', '繁體中文 (ZH-TW)')">プレビュー</button>
+          <a class="btn sub" href="overview/overview_zh-TW.html" target="_blank">開く</a>
+          <a class="btn sub" href="overview/overview_zh-TW.html?capture=1" target="_blank">画像化用</a>
+        </div>
+      </div>
+      <div class="lang-card">
+        <strong>한국어</strong>
+        <span class="code">overview_ko.html</span>
+        <div class="btn-row">
+          <button class="btn" onclick="preview('overview/overview_ko.html', '한국어 (KO)')">プレビュー</button>
+          <a class="btn sub" href="overview/overview_ko.html" target="_blank">開く</a>
+          <a class="btn sub" href="overview/overview_ko.html?capture=1" target="_blank">画像化用</a>
+        </div>
+      </div>
+      <div class="lang-card">
+        <strong>Русский</strong>
+        <span class="code">overview_ru.html</span>
+        <div class="btn-row">
+          <button class="btn" onclick="preview('overview/overview_ru.html', 'Русский (RU)')">プレビュー</button>
+          <a class="btn sub" href="overview/overview_ru.html" target="_blank">開く</a>
+          <a class="btn sub" href="overview/overview_ru.html?capture=1" target="_blank">画像化用</a>
+        </div>
+      </div>
+    </div>
+    <p class="note">※「画像化用」は上の言語ツールバーを隠した幅 620px 表示（<code>?capture=1</code>）で開きます。元の切替式ファイル：<a class="btn sub" href="overview/StresslessPodAndShuttle_Overview.html" target="_blank">StresslessPodAndShuttle_Overview.html</a></p>
+
+    <div class="preview-bar">
+      <span id="preview-label">現在のプレビュー：日本語 (JA)</span>
+    </div>
+    <iframe id="preview-frame" class="preview" src="overview/overview_ja.html"></iframe>
+  </section>
+
+  <section>
+    <h2>2. 撮影済み動画（videos/）・GIF（gifs/）</h2>
+    <div class="media-grid">
+      <div class="media-card">
+        <h3>stresslessshuttle2.mp4（実プレイ撮影・最新）</h3>
+        <span class="meta">メンバー一括選択 → 物資選択 → 目的地 → 積み込み → 離陸</span>
+        <video src="videos/stresslessshuttle2.mp4" controls loop muted></video>
+        <div class="btn-row">
+          <a class="btn sub" href="videos/stresslessshuttle2.mp4" target="_blank">MP4</a>
+          <a class="btn sub" href="gifs/stresslessshuttle2.gif" target="_blank">GIF (620px)</a>
+        </div>
+      </div>
+      <div class="media-card">
+        <h3>shuttle_launch.mp4（自動撮影・クリーン版）</h3>
+        <span class="meta">名札ゼロ・UIゼロ／積み込み → オーバーレイ → 離陸</span>
+        <video src="videos/shuttle_launch.mp4" controls loop muted></video>
+        <div class="btn-row">
+          <a class="btn sub" href="videos/shuttle_launch.mp4" target="_blank">MP4</a>
+          <a class="btn sub" href="gifs/shuttle_launch.gif" target="_blank">GIF (620px)</a>
+        </div>
+      </div>
+      <div class="media-card">
+        <h3>GIF プレビュー：stresslessshuttle2.gif</h3>
+        <span class="meta">Steam ワークショップ／GitHub 用（幅 620px）</span>
+        <img src="gifs/stresslessshuttle2.gif" alt="stresslessshuttle2.gif">
+      </div>
+      <div class="media-card">
+        <h3>GIF プレビュー：shuttle_launch.gif</h3>
+        <span class="meta">Steam ワークショップ／GitHub 用（幅 620px）</span>
+        <img src="gifs/shuttle_launch.gif" alt="shuttle_launch.gif">
+      </div>
+    </div>
+    <p class="note">その他の保管動画：<a class="btn sub" href="videos/stresslessshuttle.mp4" target="_blank">stresslessshuttle.mp4</a> <a class="btn sub" href="videos/pod_board.mp4" target="_blank">pod_board.mp4</a> <a class="btn sub" href="videos/shuttle_return.mp4" target="_blank">shuttle_return.mp4</a></p>
+  </section>
+</div>
+<script>
+function preview(url, label) {
+  document.getElementById('preview-frame').src = url;
+  document.getElementById('preview-label').textContent = '現在のプレビュー：' + label;
+}
+</script>
+</body>
+</html>

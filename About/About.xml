@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Stressless Pod and Shuttle</name>
+  <author>Barbed wire</author>
+  <packageId>barbedwire.launchscheduler</packageId>
+  <modIconPath>UI/Commands/ScheduleLaunch</modIconPath>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.1.0</modVersion>
+  <description>Adds a dedicated auto-launch gizmo to transport pods and Odyssey shuttles. Choose cargo, pawns, and destination in one seamless flow—background world pre-warming eliminates world map loading lag while you pick cargo, and once loading finishes, a smooth 1-second clock gauge fills before automatic liftoff.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </loadAfter>
+</ModMetaData>
