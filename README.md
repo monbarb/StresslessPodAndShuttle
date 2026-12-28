@@ -1,54 +1,61 @@
-# Stressless Pod and Shuttle
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-JP-2da44e?style=for-the-badge" alt="日本語"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-EN-1f6feb?style=for-the-badge" alt="English"></a>
+</p>
 
-**RimWorld 1.6 / 1.7 (Harmony required / Odyssey supported)**
+<h1 align="center">Stressless Pod and Shuttle</h1>
 
-Adds a dedicated **Auto-launch** workflow, **Return to base** shuttle beacons, **Quick-board** right-click actions, and clean world-space progress overlays to transport pods and Odyssey shuttles—while eliminating world-map switching lag via background layer pre-warming.
+<p align="center">
+  RimWorld 1.6 / 1.7 向けの QoL MOD です。<br>
+  ドロップポッドやシャトルの積み込み・発射・帰還・下船の手間を減らし、快適に運用できるようにします。
+</p>
 
----
+<p align="center">
+  <img src="docs/gifs/stresslessshuttle2.gif" alt="Demo GIF" width="620">
+</p>
 
-## Features (English)
+<p align="center">
+  <img src="docs/images/ja/overview.png" alt="Overview (JA)" width="620">
+</p>
 
-- **One-Flow Auto-Launch**: Click **Auto-launch** (or **Auto-launch group**) on transport pods or Odyssey shuttles to select cargo/pawns and immediately choose a destination. Use **Launch as-is** at any time to fire immediately with what is already loaded, or **Cancel auto-launch** to clear only the schedule while keeping cargo and hauling jobs intact.
-- **Eliminates World Map Loading Lag**: While you pick cargo and pawns in the loading dialog, dirty world map layers (terrain, roads, rivers, settlements, etc.) are pre-warmed incrementally in the background (1.5 ms/frame budget), eliminating stutter when opening the world map.
-- **Return to Base & Shuttle Landing Beacons**:
-  - Place 4 **Shuttle landing beacons** (5W power, cyan light) at the corners of a clear area (minimum 5×5 interior) to form a return landing pad. Pads are filled automatically in completion order, and turn red while a returning shuttle has reserved a slot.
-  - Supports per-pad **Auto-unload cargo**, configurable **Shuttle Auto-Parking** orientation priorities (Horizontal/Vertical first, East/West/North/South facing), roofed-tile warning highlights, and **Return to base** gizmos on map shuttles, away-map `MapParent`s, and world-map shuttle caravans.
-- **Right-Click Quick Boarding**: Select one or more colonists and right-click a pod or shuttle to **Board** or **Board and schedule launch**. Validates mass capacity up front and automatically distributes multi-selected colonists across available pods in the same contiguous launcher lane.
-- **Clean In-World Overlays (Configurable & Toggleable)**:
-  - **Occupant badge** (top-right): Shows boarded (cyan/yellow) and waiting (gray) silhouettes so you can spot pawns aboard or on their way at a glance.
-  - **Progress & countdown gauge** (bottom-right): Unscheduled loaded pods/shuttles show a yellow-to-emerald mass ring. Scheduled transporters show a translucent 10:10 clock with a cyan-to-emerald loading progress ring, then smoothly sweep an emerald-green 1-second radial countdown pie before liftoff with a cyan pulse ring, sparks, and chime.
-  - Opacity and individual toggles for occupant icons and progress rings are available in Mod Settings.
-- **Fewest Pods, Best-Fuelled Launchers**: Multi-pod loads are packed with First Fit Decreasing (heaviest first) into pods ordered by launcher fuel (most first), keeping a small headroom margin (3%, at least 2 kg) when possible so pawns boarding with extra items do not overload a pod. Pawns are never split, gear and inventory count, and selections that cannot fit pod by pod are refused upfront. Applies to manual loads too, and runs after Bulk Load For Transporters.
-- **Empty Pods Stay Behind**: When a scheduled pod group launches, pods that ended up empty are detached from the group and stay on their launchers.
-- **Pre-Launch Safety & Overweight Rebalancing**: Validates roof, fuel, range, pilot presence, arrival validity, and shuttle cooldown before liftoff. If a pod is overweight right before liftoff, excess cargo is shifted to sibling pods with spare room; items are never dropped onto the ground automatically—if excess remains, the launch aborts safely with a clear reason.
-- **Nothing Left Behind & Pawns Stay Together**: Tracks cargo on the ground, inside storage buildings (including Adaptive Storage / NeatStorage), in haulers' hands, and in boarding/loading pawns' inventories, adopting split/dropped stacks automatically. Planned pawns who step out (e.g. a baby taken out to be fed) are put back on the load list when ready; babies inside scheduled pods do not trigger crying/giggling fits or routine childcare pull-outs (with a malnutrition safety valve); downed pawns/prisoners are kept on the load list and never ejected out of pods.
-- **Camera View Controls**: Independent Mod Settings options to keep your current view on auto-launch, on home-base arrival, on away-map arrival (OFF by default), and when launching from an away map (liftoff animation still plays).
-- **Loading Timeout**: Single slider in Mod Settings (`6h / 12h / 24h / 48h / Off`, default `24h`). If loading stalls past the limit, vanilla's "not completely loaded—launch anyway?" confirmation appears (`Confirm` = launch as-is, `Go back` = wait another period).
-- **Shift-Click Range Multi-Select & Instant Shuttle Disembark**: Hold Shift in the loading dialog to toggle a whole row range at once (ON by default). Optional setting (OFF by default) to disembark all humanlike pawns from a player shuttle together on landing.
-- **Note on Auto-Storage Mods (e.g. Autoshelf)**: If items queued for loading are automatically converted/stored into a container (destroying and recreating the `Thing` reference) before haulers pick them up, vanilla `FindThingToHaul` may stop seeing them, triggering the loading timeout dialog—just as with manual launches. Exclude queued items from auto-conversion or adjust the timeout slider if needed.
-- **Design Scope (Vanilla Loading Logic)**: Intentionally leaves RimWorld's hauling and pod-loading job logic untouched to maximize mod compatibility.
-- **Automated Self-Test Suite**: `Tests/` contains `-quicktest` scenario tests (`Tests/run_lsauto.ps1`, `LSAutoTest.cs`, `LSAttackTest.cs`, `LSViewTest.cs`, `LSDemoTest.cs`).
+## 主な機能
 
----
+- **自動発射の予約**：積み荷とメンバーを選んで目的地を決めるだけで、積み込み完了後に自動で発射します。
+- **複数ポッドの自動バランス積み込み**：重量超過や偏りを自動で調整し、空のポッドは残して必要な分だけ発射します。
+- **右クリックですぐ搭乗・予約**：複数の入植者を選択してポッドやシャトルを右クリックすると、分乗してすぐ予約できます。
+- **範囲まとめて選択（キー変更可）**：積載画面で設定したキー（既定：`Shift`、`Ctrl` / `Alt` に変更可）を押しながらクリックすると、範囲内のアイテムをまとめて選択・解除できます。
+- **着陸ビーコンパッド＆「拠点に戻る」**：四隅にビーコンを置くだけで、帰還先を指定したパッドへ自動着陸（未設置時は安全な空き地）。Odyssey の軌道上拠点からの帰還にも対応しています。
+- **一斉下船＆自動荷降ろし**：シャトル着陸時に乗員全員を一斉に降ろし、着陸パッドの設定で荷物も自動で降ろせます。
+- **見やすいオーバーレイ**：進捗リング・発射カウントダウン時計・搭乗アイコンを表示（表示 ON/OFF・不透明度調整あり）。
+- **視点維持オプション**：予約発射時や着陸時に、見ていた画面を勝手に切り替えないように設定できます。
 
-## 機能概要（日本語）
+## 着陸ビーコンパッドの例
 
-- **積載から目的地指定まで一気通貫**: 輸送ポッド（複数まとめて自動発射）や Odyssey シャトルに追加される **「自動発射を予約」** ギズモから、積み荷・搭乗者の選択直後にそのまま目的地を指定できます。待機中は **「今の状態で発射」** で即座に発射でき、**「自動発射を解除」** で積載作業を保ったまま予約だけを取り消せます。
-- **ワールドマップ読み込みのラグを解消**: 積み荷を選んでいる間に、裏側でワールドマップの描画レイヤー（地形・道路・河川・拠点など）を少しずつ事前生成（1フレーム最大 1.5ms）し、目的地選択時のカクつきを抑えます。
-- **拠点帰還＆シャトル着陸ビーコン**:
-  - 空きエリアの四隅に **シャトル着陸ビーコン**（5W・水色ライト）を4つ設置すると着陸パッド（最小内寸 5×5）として有効化され、完成順に自動利用されます。帰還予約が入るとビーコンが赤く点灯し、屋根のあるマスも選択時に強調表示されます。
-  - パッド単位の **「積荷を自動でおろす」**、MOD 設定での **シャトル自動配置の向き優先度**（横置き/縦置き優先・東西南北）、さらにマップ上のシャトル・遠征先マップ（ワールド上）・シャトル帯同キャラバンからの **「拠点に戻る」** ギズモに対応しています。
-- **右クリックでクイック搭乗**: コロニストを1人または複数選択してポッド／シャトルを右クリックすると、重量上限を事前チェックした上で **「乗せる」**・**「乗せて発射予約」** が選べます。複数人選択時は同じレーン上の空きポッドへ自動で振り分けます。
-- **直感的なワールド内オーバーレイ（不透明度・個別 ON/OFF 対応）**:
-  - **搭乗アイコン（右上）**: 搭乗済み（シアン／黄）と乗車待ち（グレー）を人型シルエットで表示します。
-  - **進捗・カウントダウンゲージ（右下）**: 未予約でも積載中なら黄色→緑の質量リングを表示。予約中は半透明の10時10分時計＋シアン→緑の積載進捗リングを表示し、完了後は **1秒かけてエメラルドグリーンの円グラフが滑らかに満ち**、光輪エフェクト・火花・効果音とともに自動発射します。
-- **ポッドは少なく、燃料の多い発射台から**: 複数ポッドの積み込み時は First Fit Decreasing（重い順）＋燃料の多い発射台優先で自動配分し、収まる場合は各ポッドに余裕（3%、最低 2kg）を残します。人は分割せず装備・持ち物も計上し、どう分けても1台ずつに収まらない選択は開始時に断ります（通常積載や Bulk Load For Transporters 併用時にも動作）。
-- **空のポッドは発射台に残す**: 予約発射の完了時に空のままだったポッドはグループから外して発射台に残し、中身のあるポッドだけを発射します。
-- **発射前の安全検証と重量再配分**: 屋根・燃料・射程・パイロット搭乗・着弾先の有効性・シャトルのクールダウンを自動検証します。発射直前に重量超過したポッドがある場合、空きのある他ポッドへ余剰荷物を移して調整します（地面への勝手な荷降ろしは行わず、それでも収まらない場合は理由を表示して安全に中止します）。
-- **荷物を置いていかない＆人をそろえて発射**: 地面・ストレージ建物内（Adaptive Storage / NeatStorage 等）・運搬役の手の中・搭乗/積載中ポーンの持ち物を追跡し、運搬途中で分割・ドロップされた山も自動で予定に戻します。一時的に外へ出た予定ポーンも準備ができ次第予定へ戻し、予約中ポッド内の赤ちゃんはぐずりや通常授乳による連れ出しを抑止します（栄養失調時の安全弁あり）。倒れたポーンや囚人はポッドから追い出さず、バニラ準拠で運び込みます。
-- **画面遷移の個別制御**: 自動発射時・拠点着陸時・遠征先着陸時（初期 OFF）・遠征先からの発進時の視点維持をそれぞれ MOD 設定で切り替えられます（発進アニメーションはそのまま再生されます）。
-- **積み込みタイムアウト確認**: MOD 設定の単一スライダー（`6時間 / 12時間 / 24時間 / 48時間 / 出さない`、初期 `24時間`）で設定可能。超過時はバニラの「まだ荷積みされていません…本当に発射しますか？」確認を出し、了承でそのまま発射、戻るで再待機します。
-- **Shift＋クリック範囲選択＆シャトル一斉降車**: 積載画面で Shift を押しながらクリックすると範囲内を一括切替できます（初期 ON）。またオプション（初期 OFF）で、プレイヤーシャトル着陸時に人間ポーンを全員まとめて降ろせます。
-- **自動収納系 MOD（Autoshelf 等）併用時の注意**: 積み込み待ちアイテムが運搬前に自動変換・収納されると（元の `Thing` が破棄されるため）、バニラ仕様上ポーンが対象を見失いタイムアウト確認が出る場合があります（手動発射と同様）。該当アイテムを自動変換対象外にするかタイムアウト設定を調整してください。
-- **設計方針（バニラ積載ロジック準拠）**: 他 MOD との競合を避けるため、運搬・積み込みジョブ自体のロジックには手を加えず、予約発射・複数ポッド協調・荷物配置最適化・帰還支援に徹しています。
-- **自動テスト**: `Tests/` に `-quicktest` ベースの自動シナリオテスト群（`Tests/run_lsauto.ps1` 等）を収録しています。
+四隅に水色の着陸ビーコンを4つ置くだけで、このようにシャトルが自動で整列して着陸します。
+
+<p align="center">
+  <img src="docs/images/landing_pad_example.jpg" alt="Landing Beacon Pad Example" width="460">
+</p>
+
+## 動作環境・導入
+
+- **対応バージョン**：RimWorld 1.6 / 1.7
+- **必須 MOD**：Harmony
+- **DLC**：Odyssey のシャトル・軌道層に対応（**Odyssey がなくてもドロップポッド機能は動作します**）
+- **途中導入・途中削除**：安全に行えます
+- **対応言語**：日本語・英語・中国語（簡体字／繁体字）・韓国語・ロシア語
+
+## 設定
+
+「オプション → MOD設定 → Stressless Pod and Shuttle」から、以下の5カテゴリで細かく調整できます：
+
+1. 表示・UI（オーバーレイ表示・不透明度）
+2. 画面遷移（発射・着陸時の視点維持）
+3. 積載・操作（複数選択キー・タイムアウト）
+4. シャトル（一斉下船・自動着陸の向き優先）
+5. その他
+
+## 関連ファイル
+
+- まとめページ：[docs/index.html](docs/index.html)
+- ワークショップ説明文：[ja](docs/workshop/ja/description.txt) / [en](docs/workshop/en/description.txt) / [zh](docs/workshop/zh/description.txt) / [zh-TW](docs/workshop/zh-TW/description.txt) / [ko](docs/workshop/ko/description.txt) / [ru](docs/workshop/ru/description.txt)
