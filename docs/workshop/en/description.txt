@@ -18,6 +18,10 @@ Built on top of vanilla hauling logic for strong compatibility with hauling/stor
 [*] [b]Keep current view options[/b]: Prevent forced camera jumps on auto-launch and arrival.
 [/list]
 
+[h2]Landing Beacon Pad Example[/h2]
+Place 4 cyan landing beacons at the corners and returning shuttles will park neatly inside automatically.
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
+
 [h2]Requirements &amp; Compatibility[/h2]
 [list]
 [*] RimWorld 1.6 / 1.7

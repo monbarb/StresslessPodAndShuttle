@@ -18,6 +18,10 @@
 [*] [b]시점 유지 옵션[/b]: 자동 발사나 착륙 시 보고 있던 화면이 강제로 전환되지 않게 설정할 수 있습니다.
 [/list]
 
+[h2]착륙 비콘 패드 예시[/h2]
+네 모서리에 하늘색 착륙 비콘 4개를 배치하면 귀환한 셔틀이 자동으로 깔끔하게 정렬되어 착륙합니다.
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
+
 [h2]지원 환경 및 호환성[/h2]
 [list]
 [*] RimWorld 1.6 / 1.7

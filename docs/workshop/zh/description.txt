@@ -18,6 +18,10 @@
 [*] [b]视角保持选项[/b]：自动发射或着陆时不强制切换当前视角。
 [/list]
 
+[h2]降落信标坪示例[/h2]
+在四角放置 4 个浅蓝色降落信标，返航的穿梭机就会自动整齐停放在区域内。
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
+
 [h2]运行环境与兼容性[/h2]
 [list]
 [*] 支持版本：RimWorld 1.6 / 1.7

@@ -18,6 +18,10 @@
 [*] [b]視点維持オプション[/b]：予約発射時や着陸時に、見ていた画面を勝手に切り替えないように設定できます。
 [/list]
 
+[h2]着陸ビーコンパッドの例[/h2]
+四隅に水色の着陸ビーコンを4つ置くだけで、このようにシャトルが自動で整列して着陸します。
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
+
 [h2]動作環境・導入[/h2]
 [list]
 [*] 対応バージョン：RimWorld 1.6 / 1.7
