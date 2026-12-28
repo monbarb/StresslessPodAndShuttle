@@ -5,6 +5,22 @@
 
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/ko/overview.png[/img]
 
+[h2]주요 기능[/h2]
+[b]적재 및 발사[/b]
+[list]
+[*] [b]자동 발사 예약[/b] — 화물과 목적지를 한 번에 지정하면 완료 후 자동 발사
+[*] [b]자동 무게 균형[/b] — 여러 포드의 무게를 최적화하고 빈 포드는 남김
+[*] [b]범위 일괄 선택[/b] — Shift(Ctrl / Alt 변경 가능) + 클릭으로 일괄 선택·해제
+[*] [b]우클릭 분승 &amp; 예약[/b] — 여러 명을 선택해 우클릭하면 자동 분승 후 발사 예약(셔틀 기본 탑승은 바닐라와 동일)
+[/list]
+
+[b]귀환·착륙·화면[/b]
+[list]
+[*] [b]착륙 비콘 패드[/b] — 네 모서리에 4개 배치 시 자동 정렬 착륙 및 자동 하역(Odyssey 궤도 귀환 지원)
+[*] [b]일괄 하차[/b] — 착륙 시 인간 승객을 동시에 하차(ON/OFF 가능)
+[*] [b]오버레이 &amp; 시점 유지[/b] — 진행 링·카운트다운·탑승 아이콘 표시 및 강제 카메라 이동 방지
+[/list]
+
 [h2]착륙 패드 예시[/h2]
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
 
@@ -17,3 +33,5 @@
 [/list]
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]
+
+※이 모드는 AI를 활용해 제작되었습니다.

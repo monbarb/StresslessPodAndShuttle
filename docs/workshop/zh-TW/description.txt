@@ -5,6 +5,22 @@
 
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/zh-TW/overview.png[/img]
 
+[h2]主要功能[/h2]
+[b]裝載與發射[/b]
+[list]
+[*] [b]自動發射預約[/b] — 一次選擇貨物與目的地，裝完自動發射
+[*] [b]自動重量平衡[/b] — 最佳化多艙重量分配，空艙留在發射台
+[*] [b]範圍批次選擇[/b] — Shift（可改為 Ctrl / Alt）＋點擊批次選擇或取消
+[*] [b]右鍵分乘與預約[/b] — 選中多人右鍵即可自動分乘並預約發射（穿梭機基礎登機與原版相同）
+[/list]
+
+[b]返航・著陸・介面[/b]
+[list]
+[*] [b]降落信標坪[/b] — 四角放置4個信標即可自動整齊降落與自動卸貨（支援 Odyssey 軌道返航）
+[*] [b]全員同時下機[/b] — 著陸時所有人類乘客一齊下機（可開關）
+[*] [b]懸浮指示與視角保持[/b] — 進度圓環、倒數計時、乘員圖示及防強制跳轉鏡頭
+[/list]
+
 [h2]降落信標坪範例[/h2]
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
 
@@ -17,3 +33,5 @@
 [/list]
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]
+
+※本 MOD 的製作過程中也使用了 AI。

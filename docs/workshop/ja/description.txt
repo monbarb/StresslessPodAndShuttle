@@ -1,9 +1,25 @@
 [h1]Stressless Pod and Shuttle[/h1]
-ドロップポッド・シャトルの積み込みから発射・帰還・下船までを自動化する QoL MOD。
+ドロップポッド・シャトルの積み込みから発射・帰還・下船までを快適にする QoL MOD。
 
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
 
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/ja/overview.png[/img]
+
+[h2]主な機能[/h2]
+[b]発射・積み込み[/b]
+[list]
+[*] [b]自動発射の予約[/b] ― 積み荷と目的地を一度に指定し、完了後に自動で発射
+[*] [b]自動バランス積み込み[/b] ― 複数ポッドの重量を最適化し、空ポッドは残して発射
+[*] [b]範囲まとめて選択[/b] ― Shift（Ctrl / Alt に変更可）＋クリックで一括選択・解除
+[*] [b]右クリックで分乗＆予約[/b] ― 複数人を選んで右クリックするだけで自動分乗し、そのまま発射予約（シャトルの通常搭乗はバニラ同様）
+[/list]
+
+[b]帰還・着陸・表示[/b]
+[list]
+[*] [b]着陸ビーコンパッド[/b] ― 四隅に置くだけで自動整列着陸・自動荷降ろし（Odyssey 軌道帰還にも対応）
+[*] [b]一斉下船[/b] ― 着陸時に乗員全員をまとめて下船（ON/OFF 可）
+[*] [b]オーバーレイ＆視点維持[/b] ― 進捗リング・カウントダウン時計・搭乗アイコン表示と、勝手なカメラ移動の防止
+[/list]
 
 [h2]着陸ビーコンパッドの例[/h2]
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
@@ -17,3 +33,5 @@
 [/list]
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]
+
+※この MOD の制作には AI も使用しています。

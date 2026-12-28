@@ -21,7 +21,7 @@
 
 - **Auto-launch scheduling**: Pick cargo, pawns, and destination in one step—pods and shuttles launch automatically when loading completes.
 - **Smart pod mass balancing**: Balances cargo across pods automatically, avoids overweight errors, and leaves empty pods behind.
-- **Right-click quick board & schedule**: Select multiple colonists and right-click a pod or shuttle to distribute them and schedule immediately.
+- **Right-click distribute & schedule**: Select multiple colonists and right-click a pod or shuttle to distribute them and schedule immediately (standard shuttle boarding works as in vanilla).
 - **Range multi-select (customizable key)**: Hold your chosen key (default: `Shift`, changeable to `Ctrl` or `Alt`) and click in the loading dialog to select or clear a range of items at once.
 - **Landing beacon pads & Return to base**: Place 4 beacons at corners to define shuttle landing pads (or fall back to open space). Supports returning from Odyssey orbital bases.
 - **Instant disembark & auto-unload**: All humanlike passengers disembark together on landing; pads can auto-unload cargo items.
@@ -58,3 +58,7 @@ Configure everything in **Options → Mod Settings → Stressless Pod and Shuttl
 
 - Portal: [docs/index.html](docs/index.html)
 - Steam Workshop BBCode: [ja](docs/workshop/ja/description.txt) / [en](docs/workshop/en/description.txt) / [zh](docs/workshop/zh/description.txt) / [zh-TW](docs/workshop/zh-TW/description.txt) / [ko](docs/workshop/ko/description.txt) / [ru](docs/workshop/ru/description.txt)
+
+---
+
+Note: AI tools were also used in the creation of this mod.

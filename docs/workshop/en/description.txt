@@ -5,6 +5,22 @@ QoL mod that streamlines drop pod and shuttle loading, launching, returning, and
 
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/en/overview.png[/img]
 
+[h2]Key Features[/h2]
+[b]Loading &amp; Launch[/b]
+[list]
+[*] [b]Auto-launch scheduling[/b] — Pick cargo and destination in one step; launches automatically when ready
+[*] [b]Auto mass balancing[/b] — Balances weight across pods and leaves empty pods behind
+[*] [b]Range multi-select[/b] — Shift (changeable to Ctrl / Alt) + click to select or clear a range at once
+[*] [b]Right-click distribute &amp; schedule[/b] — Select multiple pawns and right-click to distribute them and schedule launch (standard shuttle boarding works as in vanilla)
+[/list]
+
+[b]Return, Landing &amp; UI[/b]
+[list]
+[*] [b]Landing beacon pads[/b] — Place 4 corner beacons for aligned auto-landing &amp; auto-unload (supports Odyssey orbital return)
+[*] [b]Instant disembark[/b] — Disembark all humanlike passengers together on landing (toggleable)
+[*] [b]Overlays &amp; camera control[/b] — Progress ring, countdown clock, occupant icons, and keep-view options
+[/list]
+
 [h2]Landing Pad Example[/h2]
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
 
@@ -17,3 +33,5 @@ QoL mod that streamlines drop pod and shuttle loading, launching, returning, and
 [/list]
 
 [url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]
+
+Note: AI tools were also used in the creation of this mod.
