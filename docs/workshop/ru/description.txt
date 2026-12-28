@@ -1,9 +1,9 @@
 [h1]Stressless Pod and Shuttle[/h1]
 QoL-мод для удобной погрузки, запуска, возврата и высадки из капсул и шаттлов.
 
-[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
-
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/ru/overview.png[/img]
+
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
 
 [h2]Основные функции[/h2]
 [b]Погрузка и запуск[/b]

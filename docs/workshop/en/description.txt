@@ -1,9 +1,9 @@
 [h1]Stressless Pod and Shuttle[/h1]
 QoL mod that streamlines drop pod and shuttle loading, launching, returning, and disembarking.
 
-[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
-
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/en/overview.png[/img]
+
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
 
 [h2]Key Features[/h2]
 [b]Loading &amp; Launch[/b]

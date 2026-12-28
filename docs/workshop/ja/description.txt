@@ -1,9 +1,9 @@
 [h1]Stressless Pod and Shuttle[/h1]
 ドロップポッド・シャトルの積み込みから発射・帰還・下船までを快適にする QoL MOD。
 
-[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
-
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/ja/overview.png[/img]
+
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
 
 [h2]主な機能[/h2]
 [b]発射・積み込み[/b]

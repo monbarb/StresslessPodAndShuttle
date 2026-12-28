@@ -1,9 +1,9 @@
 [h1]Stressless Pod and Shuttle[/h1]
 簡化運輸艙與穿梭機裝載、發射、返航與下機操作的體驗最佳化 MOD。
 
-[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
-
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/zh-TW/overview.png[/img]
+
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
 
 [h2]主要功能[/h2]
 [b]裝載與發射[/b]

@@ -1,9 +1,9 @@
 [h1]Stressless Pod and Shuttle[/h1]
 수송 포드와 셔틀의 적재·발사·귀환·하차를 자동화하는 편의성 모드.
 
-[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
-
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/ko/overview.png[/img]
+
+[img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
 
 [h2]주요 기능[/h2]
 [b]적재 및 발사[/b]

@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <img src="docs/gifs/stresslessshuttle2.gif" alt="Demo GIF" width="620">
+  <img src="docs/images/en/overview.png" alt="Overview (EN)" width="620">
 </p>
 
 <p align="center">
-  <img src="docs/images/en/overview.png" alt="Overview (EN)" width="620">
+  <img src="docs/gifs/stresslessshuttle2.gif" alt="Demo GIF" width="620">
 </p>
 
 ## Key Features
