@@ -9,10 +9,17 @@
     <li>1.7</li>
   </supportedVersions>
   <modVersion>1.1.0</modVersion>
-  <description>Adds a dedicated auto-launch gizmo to transport pods and Odyssey shuttles. Choose cargo, pawns, and destination in one seamless flow—background world pre-warming eliminates world map loading lag while you pick cargo, and once loading finishes, a smooth 1-second clock gauge fills before automatic liftoff.
+  <description>Adds auto-launch scheduling, pod mass balancing, range multi-select (Shift/Ctrl/Alt), right-click distribute &amp; schedule, landing beacon pads with auto-unload, instant shuttle disembark, clear overlays, and keep-view options.
 
 Requirements: Harmony is required. Odyssey DLC is optional (drop pod features work without Odyssey; shuttle and orbital return features require Odyssey).
-Languages: English, Japanese, Simplified Chinese, Traditional Chinese, Korean, Russian.</description>
+Languages: English, Japanese, Simplified Chinese, Traditional Chinese, Korean, Russian.
+
+---
+
+ドロップポッド・シャトルの自動発射予約、自動バランス積み込み、範囲まとめて選択（Shift/Ctrl/Alt）、右クリックで分乗＆発射予約、着陸ビーコンパッド・自動荷降ろし、一斉下船、オーバーレイ表示、視点維持オプションを追加する QoL MOD です。
+
+動作環境：Harmony 必須。Odyssey DLC は任意（なしでもドロップポッド機能は利用可／シャトル・軌道帰還は Odyssey 必須）。
+対応言語：英語・日本語・中国語（簡体字／繁体字）・韓国語・ロシア語。</description>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
