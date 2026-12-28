@@ -1,35 +1,19 @@
-[h1]STRESSLESS POD AND SHUTTLE[/h1]
-一款減少運輸艙與穿梭機裝載、發射、返航及下機繁瑣點擊操作的體驗最佳化（QoL）MOD。
-基於原版搬運邏輯設計，與大多數搬運／倉儲 MOD 相容性良好。
+[h1]Stressless Pod and Shuttle[/h1]
+簡化運輸艙與穿梭機裝載、發射、返航與下機操作的體驗最佳化 MOD。
 
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
 
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/zh-TW/overview.png[/img]
 
-[h2]主要功能[/h2]
-[list]
-[*] [b]自動發射預約[/b]：一次選擇貨物、人員與目的地，裝載完成即自動發射。
-[*] [b]多艙自動重量平衡[/b]：自動合理分配重量，避免超重錯誤，並將空艙留在發射台。
-[*] [b]右鍵快速登機與預約[/b]：選中多名殖民者右鍵點擊運輸艙或穿梭機即可自動分乘並預約發射。
-[*] [b]範圍批次選擇（按鍵可自訂）[/b]：在裝載介面按住指定鍵（預設 Shift，可改為 Ctrl / Alt）並點擊，即可一次性選擇或取消範圍內物品。
-[*] [b]降落信標坪與「返回基地」[/b]：在四角放置 4 個信標即可指定降落坪（未放置時自動選擇空地）。支援從 Odyssey 軌道據點返航。
-[*] [b]全員同時下機與自動卸貨[/b]：穿梭機著陸時人類乘客一齊下機，也可在降落坪開啟自動卸貨。
-[*] [b]直觀懸浮指示[/b]：裝載進度圓環、發射倒數時鐘與乘員圖示（可開關並調整不透明度）。
-[*] [b]視角保持選項[/b]：自動發射或著陸時不強制切換目前視角。
-[/list]
-
 [h2]降落信標坪範例[/h2]
-在四角放置 4 個淺藍色降落信標，返航的穿梭機就會自動整齊停放在區域內。
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
 
-[h2]執行環境與相容性[/h2]
+[h2]執行環境[/h2]
 [list]
-[*] 支援版本：RimWorld 1.6 / 1.7
-[*] 前置 MOD：Harmony
-[*] 支援 Odyssey DLC（穿梭機與軌道層）；無 DLC 也可使用運輸艙功能。
-[*] 支援中途加入與移除。
-[*] 內建語言：英語、日語、簡體中文、繁體中文、韓語、俄語。
+[*] RimWorld 1.6 / 1.7
+[*] 必需：Harmony
+[*] Odyssey：可選（無 DLC 也可使用運輸艙功能）
+[*] 支援中途增刪 ／ 支援6種語言（英・日・簡・繁・韓・俄）
 [/list]
 
-[h2]原始碼與問題回報[/h2]
-[url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub 儲存庫[/url]
+[url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]

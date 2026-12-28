@@ -1,35 +1,19 @@
-[h1]STRESSLESS POD AND SHUTTLE[/h1]
-수송 포드와 셔틀의 적재, 발사, 귀환, 하차 과정에서 반복되는 클릭을 줄여 주는 편의성(QoL) 모드입니다.
-바닐라 운반 로직을 그대로 활용해 다른 운반/저장 모드와의 호환성이 높습니다.
+[h1]Stressless Pod and Shuttle[/h1]
+수송 포드와 셔틀의 적재·발사·귀환·하차를 자동화하는 편의성 모드.
 
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/gifs/stresslessshuttle2.gif[/img]
 
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/ko/overview.png[/img]
 
-[h2]주요 기능[/h2]
-[list]
-[*] [b]자동 발사 예약[/b]: 화물, 인원, 목적지를 한 번에 지정하면 적재 완료 즉시 자동 발사됩니다.
-[*] [b]다중 포드 자동 무게 균형[/b]: 무게를 자동으로 배분해 과적을 방지하고, 빈 포드는 발사대에 남겨 둡니다.
-[*] [b]우클릭 빠른 탑승·예약[/b]: 여러 정착민을 선택한 채 포드나 셔틀을 우클릭하면 자동으로 나누어 탑승하고 예약합니다.
-[*] [b]범위 일괄 선택(키 변경 가능)[/b]: 적재 창에서 설정한 키(기본 Shift, Ctrl/Alt 변경 가능)를 누른 채 클릭해 범위 내 항목을 한 번에 선택/해제합니다.
-[*] [b]착륙 비콘 패드 &amp; 기지로 귀환[/b]: 네 모서리에 비콘 4개를 놓으면 지정된 패드로 자동 착륙합니다(미설치 시 빈 공간). Odyssey 궤도 거점 귀환도 지원합니다.
-[*] [b]일괄 하차 &amp; 자동 하역[/b]: 셔틀 착륙 시 인간 승객이 동시에 내리며, 착륙 패드에서 화물 자동 하역도 설정할 수 있습니다.
-[*] [b]직관적인 오버레이[/b]: 적재 진행 링, 카운트다운 시계, 탑승 아이콘을 표시합니다(표시 ON/OFF 및 불투명도 조절 가능).
-[*] [b]시점 유지 옵션[/b]: 자동 발사나 착륙 시 보고 있던 화면이 강제로 전환되지 않게 설정할 수 있습니다.
-[/list]
-
-[h2]착륙 비콘 패드 예시[/h2]
-네 모서리에 하늘색 착륙 비콘 4개를 배치하면 귀환한 셔틀이 자동으로 깔끔하게 정렬되어 착륙합니다.
+[h2]착륙 패드 예시[/h2]
 [img]https://raw.githubusercontent.com/monbarb/StresslessPodAndShuttle/main/docs/images/landing_pad_example.jpg[/img]
 
-[h2]지원 환경 및 호환성[/h2]
+[h2]지원 환경[/h2]
 [list]
 [*] RimWorld 1.6 / 1.7
-[*] 필수 모드: Harmony
-[*] Odyssey DLC 지원(셔틀 및 궤도층). DLC가 없어도 수송 포드 기능을 사용할 수 있습니다.
-[*] 중간 도입 및 제거 가능.
-[*] 지원 언어: 영어, 일본어, 중국어 간체, 중국어 번체, 한국어, 러시아어.
+[*] 필수: Harmony
+[*] Odyssey: 선택 (없어도 수송 포드 기능 작동)
+[*] 중간 도입·제거 가능 / 6개 언어 지원 (영·일·중간·중번·한·러)
 [/list]
 
-[h2]소스 코드 및 버그 제보[/h2]
-[url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub 저장소[/url]
+[url=https://github.com/monbarb/StresslessPodAndShuttle]GitHub[/url]
